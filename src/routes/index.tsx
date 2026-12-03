@@ -145,7 +145,7 @@ function HomePage() {
           />
         </section>
 
-        <section className="m-0 w-full bg-onyx p-0">
+        <section className="m-0 w-full bg-onyx px-0 py-[100px]">
           <div className="grid items-center gap-0 lg:grid-cols-2 lg:gap-0">
             <div data-reveal className="reveal zoom-frame m-0 w-full overflow-hidden">
               <img
