@@ -107,36 +107,30 @@ function JournalPage() {
           {entries.map((entry, index) => (
             <article
               key={entry.number}
-              className="shell grid gap-8 border-b border-border py-16 md:py-24 lg:grid-cols-12 lg:gap-10 xl:gap-14"
+              className="grid border-b border-border lg:min-h-[760px] lg:grid-cols-2"
             >
               <div
                 data-reveal
-                className={`reveal lg:col-span-2 ${index % 2 === 0 ? "lg:col-start-1" : "lg:col-start-1"}`}
-              >
-                <p className="font-serif text-4xl font-light">{entry.number}</p>
-                <p className="eyebrow mt-4 max-w-[12ch]">{entry.tag}</p>
-              </div>
-
-              <div
-                data-reveal
-                className={`reveal zoom-frame bg-secondary lg:col-span-6 ${index % 2 === 0 ? "lg:col-start-3 lg:row-start-1" : "lg:col-start-7 lg:row-start-1"}`}
+                className={`reveal zoom-frame bg-secondary ${index % 2 === 0 ? "lg:col-start-1 lg:row-start-1" : "lg:col-start-2 lg:row-start-1"}`}
               >
                 <img
                   src={entry.image}
                   alt={entry.title}
                   loading="lazy"
-                  className="aspect-[3/4] w-full object-cover"
+                  className="aspect-[4/5] w-full object-cover lg:h-full lg:aspect-auto"
                 />
               </div>
 
               <div
                 data-reveal
-                className={`reveal flex flex-col justify-center lg:col-span-4 ${index % 2 === 0 ? "lg:col-start-9 lg:row-start-1" : "lg:col-start-3 lg:row-start-1"}`}
+                className={`reveal flex flex-col justify-center px-8 py-16 md:px-16 lg:px-[10%] lg:py-24 ${index % 2 === 0 ? "lg:col-start-2 lg:row-start-1" : "lg:col-start-1 lg:row-start-1"}`}
               >
+                <p className="font-serif text-4xl font-light">{entry.number}</p>
+                <p className="eyebrow mt-4 mb-12 max-w-[12ch]">{entry.tag}</p>
                 <h2 className="display text-[2.4rem] leading-[1.05] md:text-[3.5rem]">
                   {entry.title}
                 </h2>
-                <p className="mt-8 leading-[1.9] text-muted-foreground">{entry.body}</p>
+                <p className="mt-8 max-w-[42ch] leading-[1.9] text-muted-foreground">{entry.body}</p>
                 <a href="#top" className="eyebrow link-underline mt-10 w-fit text-foreground">
                   {entry.label}
                 </a>
