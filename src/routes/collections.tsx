@@ -5,14 +5,21 @@ import { Footer, Newsletter } from "@/components/qissa/sections";
 import { useReveal } from "@/hooks/use-reveal";
 
 import bcjMain from "../../BCJ main.jpeg";
+import bcjStud from "../../BCJ stud.jpeg";
 import mrjMain from "../../MRJ main.jpeg";
+import mrjStud from "../../MRJ stud.jpeg";
 import pgjMain from "../../PGJ main.jpeg";
+import gpjStud from "../../GPJ stud.png";
 import bfjMain from "../../BFJ main.jpeg";
+import bfjStud from "../../BFJ stud.png";
 import bhMain from "../../BH main.jpeg";
+import bhStud from "../../BH stud.png";
 import whMain from "../../WH main.jpeg";
+import whStud from "../../WH stud.png";
 import hbhMain from "../../HBH main.jpeg";
 import hwhMain from "../../HWH main.jpeg";
 import bcwhMain from "../../BCWH main.png";
+import bwhStud from "../../BWH stud.png";
 import bfljMain from "../../BFLJ main.jpeg";
 import rfljMain from "../../RFLJ main.jpeg";
 import mfljMain from "../../MFLJ main.jpeg";
@@ -32,15 +39,15 @@ export const Route = createFileRoute("/collections")({
 });
 
 const pieces = [
-  { img: bcjMain, name: "Black Crocodile", cat: "Jacket", price: "₹ 2,580", mrp: 4300, discount: "40%", to: "/velocita" as const },
-  { img: mrjMain, name: "Marlboro Red", cat: "Jacket", price: "₹ 2,460", mrp: 4100, discount: "40%", to: "/notte-bomber" as const },
-  { img: pgjMain, name: "Porsche Green", cat: "Jacket", price: "₹ 2,580", mrp: 4300, discount: "40%", to: "/strada-blouson" as const },
-  { img: bfjMain, name: "Black Ferrari", cat: "Jacket", price: "₹ 2,460", mrp: 4100, discount: "40%", to: "/alba-shearling" as const },
-  { img: bhMain, name: "Black Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/riposo-quilted" as const },
-  { img: whMain, name: "White Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/sera-moto" as const },
+  { img: bcjStud, name: "Black Crocodile", cat: "Jacket", price: "₹ 2,580", mrp: 4300, discount: "40%", to: "/velocita" as const },
+  { img: mrjStud, name: "Marlboro Red", cat: "Jacket", price: "₹ 2,460", mrp: 4100, discount: "40%", to: "/notte-bomber" as const },
+  { img: gpjStud, name: "Porsche Green", cat: "Jacket", price: "₹ 2,580", mrp: 4300, discount: "40%", to: "/strada-blouson" as const },
+  { img: bfjStud, name: "Black Ferrari", cat: "Jacket", price: "₹ 2,460", mrp: 4100, discount: "40%", to: "/alba-shearling" as const },
+  { img: bhStud, name: "Black Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/riposo-quilted" as const },
+  { img: whStud, name: "White Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/sera-moto" as const },
   { img: hbhMain, name: "Half black Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/mezzanotte-coat" as const },
   { img: hwhMain, name: "Half white Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/corso-overshirt" as const },
-  { img: bcwhMain, name: "Black Waffle Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/black-waffle-henley" as const },
+  { img: bwhStud, name: "Black Waffle Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/black-waffle-henley" as const },
   { img: bfljMain, name: "Black Faux Leather Jacket", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/black-faux-leather-jacket" as const },
   { img: rfljMain, name: "Red Faux Leather Jacket", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/red-faux-leather-jacket" as const },
   { img: mfljMain, name: "Maroon Faux Leather Jacket", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/maroon-faux-leather-jacket" as const },
