@@ -14,6 +14,9 @@ import { Route as AccountRouteImport } from './routes/account'
 import { Route as AlbaShearlingRouteImport } from './routes/alba-shearling'
 import { Route as BagRouteImport } from './routes/bag'
 import { Route as BlackWaffleHenleyRouteImport } from './routes/black-waffle-henley'
+import { Route as BlackFauxLeatherJacketRouteImport } from './routes/black-faux-leather-jacket'
+import { Route as RedFauxLeatherJacketRouteImport } from './routes/red-faux-leather-jacket'
+import { Route as MaroonFauxLeatherJacketRouteImport } from './routes/maroon-faux-leather-jacket'
 import { Route as CollectionsRouteImport } from './routes/collections'
 import { Route as CorsoOvershirtRouteImport } from './routes/corso-overshirt'
 import { Route as JournalRouteImport } from './routes/journal'
@@ -39,6 +42,9 @@ const AlbaShearlingRoute = AlbaShearlingRouteImport.update({
   path: '/alba-shearling',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlackFauxLeatherJacketRoute = BlackFauxLeatherJacketRouteImport.update({ id: '/black-faux-leather-jacket', path: '/black-faux-leather-jacket', getParentRoute: () => rootRouteImport } as any)
+const RedFauxLeatherJacketRoute = RedFauxLeatherJacketRouteImport.update({ id: '/red-faux-leather-jacket', path: '/red-faux-leather-jacket', getParentRoute: () => rootRouteImport } as any)
+const MaroonFauxLeatherJacketRoute = MaroonFauxLeatherJacketRouteImport.update({ id: '/maroon-faux-leather-jacket', path: '/maroon-faux-leather-jacket', getParentRoute: () => rootRouteImport } as any)
 const BlackWaffleHenleyRoute = BlackWaffleHenleyRouteImport.update({
   id: '/black-waffle-henley',
   path: '/black-waffle-henley',
@@ -96,6 +102,9 @@ const VelocitaRoute = VelocitaRouteImport.update({
 } as any)
 
 export interface FileRoutesByFullPath {
+  '/black-faux-leather-jacket': typeof BlackFauxLeatherJacketRoute
+  '/red-faux-leather-jacket': typeof RedFauxLeatherJacketRoute
+  '/maroon-faux-leather-jacket': typeof MaroonFauxLeatherJacketRoute
   '/': typeof IndexRoute
   '/account': typeof AccountRoute
   '/alba-shearling': typeof AlbaShearlingRoute
@@ -112,6 +121,9 @@ export interface FileRoutesByFullPath {
   '/velocita': typeof VelocitaRoute
 }
 export interface FileRoutesByTo {
+  '/black-faux-leather-jacket': typeof BlackFauxLeatherJacketRoute
+  '/red-faux-leather-jacket': typeof RedFauxLeatherJacketRoute
+  '/maroon-faux-leather-jacket': typeof MaroonFauxLeatherJacketRoute
   '/': typeof IndexRoute
   '/black-waffle-henley': typeof BlackWaffleHenleyRoute
   '/account': typeof AccountRoute
@@ -128,6 +140,9 @@ export interface FileRoutesByTo {
   '/velocita': typeof VelocitaRoute
 }
 export interface FileRoutesById {
+  '/black-faux-leather-jacket': typeof BlackFauxLeatherJacketRoute
+  '/red-faux-leather-jacket': typeof RedFauxLeatherJacketRoute
+  '/maroon-faux-leather-jacket': typeof MaroonFauxLeatherJacketRoute
   __root__: typeof rootRouteImport
   '/black-waffle-henley': typeof BlackWaffleHenleyRoute
   '/': typeof IndexRoute
@@ -147,6 +162,9 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
+    | '/black-faux-leather-jacket'
+    | '/red-faux-leather-jacket'
+    | '/maroon-faux-leather-jacket'
     | '/'
     | '/account'
     | '/alba-shearling'
@@ -163,6 +181,9 @@ export interface FileRouteTypes {
     | '/velocita'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/black-faux-leather-jacket'
+    | '/red-faux-leather-jacket'
+    | '/maroon-faux-leather-jacket'
     | '/'
     | '/account'
     | '/alba-shearling'
@@ -178,6 +199,9 @@ export interface FileRouteTypes {
     | '/strada-blouson'
     | '/velocita'
   id:
+    | '/black-faux-leather-jacket'
+    | '/red-faux-leather-jacket'
+    | '/maroon-faux-leather-jacket'
     | '__root__'
     | '/'
     | '/account'
@@ -196,6 +220,9 @@ export interface FileRouteTypes {
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
+  BlackFauxLeatherJacketRoute: typeof BlackFauxLeatherJacketRoute
+  RedFauxLeatherJacketRoute: typeof RedFauxLeatherJacketRoute
+  MaroonFauxLeatherJacketRoute: typeof MaroonFauxLeatherJacketRoute
   IndexRoute: typeof IndexRoute
   BlackWaffleHenleyRoute: typeof BlackWaffleHenleyRoute
   AccountRoute: typeof AccountRoute
@@ -235,6 +262,9 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AlbaShearlingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/black-faux-leather-jacket': { id: '/black-faux-leather-jacket'; path: '/black-faux-leather-jacket'; fullPath: '/black-faux-leather-jacket'; preLoaderRoute: typeof BlackFauxLeatherJacketRouteImport; parentRoute: typeof rootRouteImport }
+    '/red-faux-leather-jacket': { id: '/red-faux-leather-jacket'; path: '/red-faux-leather-jacket'; fullPath: '/red-faux-leather-jacket'; preLoaderRoute: typeof RedFauxLeatherJacketRouteImport; parentRoute: typeof rootRouteImport }
+    '/maroon-faux-leather-jacket': { id: '/maroon-faux-leather-jacket'; path: '/maroon-faux-leather-jacket'; fullPath: '/maroon-faux-leather-jacket'; preLoaderRoute: typeof MaroonFauxLeatherJacketRouteImport; parentRoute: typeof rootRouteImport }
     '/black-waffle-henley': {
       id: '/black-waffle-henley'
       path: '/black-waffle-henley'
@@ -316,6 +346,9 @@ declare module '@tanstack/react-router' {
 }
 
 const rootRouteChildren: RootRouteChildren = {
+  BlackFauxLeatherJacketRoute: BlackFauxLeatherJacketRoute,
+  RedFauxLeatherJacketRoute: RedFauxLeatherJacketRoute,
+  MaroonFauxLeatherJacketRoute: MaroonFauxLeatherJacketRoute,
   IndexRoute: IndexRoute,
   AccountRoute: AccountRoute,
   AlbaShearlingRoute: AlbaShearlingRoute,
