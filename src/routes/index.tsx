@@ -18,13 +18,13 @@ import vikramImage from "../../vikram.png";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "QISSAA — Wear Your Story." },
+      { title: "QISSAA — Weave Your Dreams." },
       {
         name: "description",
         content:
           "QISSAA makes leather outerwear in limited numbers — cut by hand, made to be lived in. Discover the Autumn/Winter collection.",
       },
-      { property: "og:title", content: "QISSAA — Wear Your Story." },
+      { property: "og:title", content: "QISSAA — Weave Your Dreams." },
       {
         property: "og:description",
         content:
