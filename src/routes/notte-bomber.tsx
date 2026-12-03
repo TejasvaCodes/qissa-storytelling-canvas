@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProductPage } from "@/components/qissa/product-page";
 import main from "../../MRJ main.jpeg";
+import stud from "../../MRJ stud.jpeg";
 import back from "../../MRJ back.jpeg";
 import pf1 from "../../MRJ pf1.jpeg";
 import pf2 from "../../MRJ pf2.jpeg";
@@ -16,6 +17,9 @@ const product = {
   originalPrice: 4100,
   description: "A statement jacket designed to bring character to your everyday look.",
   views: [
+    { src: main, alt: "Existing product photo — front" },
+    { src: back, alt: "Existing product photo — back" },
+    { src: stud, alt: "Studio photo" },
     { src: main, alt: "Marlboro Red Jacket — front" },
     { src: back, alt: "Marlboro Red Jacket — back" },
     { src: pf1, alt: "Marlboro Red Jacket — professional photo 1" },
