@@ -69,7 +69,7 @@ function CollectionsPage() {
               {pieces.map((p) => (
                 <Link key={p.name} to={p.to} data-reveal className="reveal group">
                   <div className={`zoom-frame relative flex aspect-[3/4] w-full items-center justify-center overflow-hidden bg-transparent ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "bg-black" : ""}`}>
-                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "scale-[1.22] opacity-45" : ""}`} />
+                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "scale-[1.22] opacity-45" : p.name === "Porsche Green" ? "scale-[1.08]" : ""}`} />
                     {(p.name === "Half black Henley" || p.name === "Half white Henley") && (
                       <span className="absolute inset-0 flex items-center justify-center bg-black/15 font-sans text-sm font-semibold uppercase tracking-[0.28em] text-white">Sold Out</span>
                     )}
