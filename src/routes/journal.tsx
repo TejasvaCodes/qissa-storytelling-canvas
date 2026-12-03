@@ -107,7 +107,7 @@ function JournalPage() {
           {entries.map((entry, index) => (
             <article
               key={entry.number}
-              className="grid border-b border-border lg:min-h-[760px] lg:grid-cols-2"
+              className="grid border-b border-border [&+article]:mt-[75px] lg:min-h-[760px] lg:grid-cols-2"
             >
               <div
                 data-reveal
