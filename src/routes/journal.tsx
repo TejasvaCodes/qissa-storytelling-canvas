@@ -60,7 +60,7 @@ function JournalPage() {
 
       <main>
         {/* Hero */}
-        <section className="relative min-h-screen bg-onyx text-background">
+        <section id="journal-hero" className="relative min-h-screen bg-onyx text-background">
           <img
             src={heroMain}
             alt="QISSAA campaign"
