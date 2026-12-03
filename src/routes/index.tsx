@@ -145,16 +145,16 @@ function HomePage() {
           />
         </section>
 
-        <section className="m-0 w-full bg-onyx py-0 md:mt-0 md:py-0">
-          <div className="grid min-h-[100svh] items-center gap-0 lg:grid-cols-2 lg:gap-0">
-            <div data-reveal className="reveal zoom-frame m-0 flex h-[100svh] w-full items-center justify-start overflow-hidden">
+        <section className="m-0 w-full bg-onyx p-0">
+          <div className="grid items-center gap-0 lg:grid-cols-2 lg:gap-0">
+            <div data-reveal className="reveal zoom-frame m-0 w-full overflow-hidden">
               <img
                 src={img4671}
                 alt="QISSAA fashion campaign portrait"
                 loading="lazy"
                 width={1200}
                 height={1500}
-                className="block h-full max-h-[100svh] w-full object-contain object-left"
+                className="block h-auto w-full object-contain object-left"
               />
             </div>
             <div data-reveal className="reveal px-8 py-12 md:px-12 lg:pr-16">
