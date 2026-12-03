@@ -5,7 +5,7 @@ import { Footer, Newsletter } from "@/components/qissa/sections";
 import { useReveal } from "@/hooks/use-reveal";
 
 import prfrHero from "../../prfr.png";
-import crocImage from "../../CROC.png";
+import img4670 from "../../IMG_4670.JPG";
 import bcjMain from "../../BCJ main.jpeg";
 import bfjMain from "../../BFJ main.jpeg";
 import mrjMain from "../../MRJ main.jpeg";
@@ -149,8 +149,8 @@ function HomePage() {
           <div className="grid min-h-[100svh] items-center gap-0 lg:grid-cols-2 lg:gap-0">
             <div data-reveal className="reveal zoom-frame m-0 flex h-[100svh] w-full items-center justify-start overflow-hidden">
               <img
-                src={crocImage}
-                alt="Close-up of QISSAA black crocodile leather"
+                src={img4670}
+                alt="QISSAA fashion campaign portrait"
                 loading="lazy"
                 width={1200}
                 height={1500}
