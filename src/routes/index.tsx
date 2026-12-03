@@ -16,7 +16,7 @@ import img4600 from "../../IMG_4600.JPG";
 import darkCinematicImage from "../../exact_dark_cinematic_photo_4k.png";
 import vikramImage from "../../vikram.png";
 import goldenHourImage from "../../hero_golden_hour_4k.png";
-import porscheRooftopImage from "../../porsche_rooftop_portrait_4k.png";
+import porscheRooftopImage from "../../portrait_2k.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
