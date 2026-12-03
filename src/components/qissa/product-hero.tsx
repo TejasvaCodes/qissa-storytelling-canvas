@@ -10,6 +10,7 @@ export type ProductConfig = {
   number: string;
   price: number;
   originalPrice?: number;
+  soldOut?: boolean;
   description: string;
   views: ProductView[];
   colours?: { name: string; swatch: string }[];
@@ -84,7 +85,7 @@ export function ProductHero({ product }: { product: ProductConfig }) {
           <div className="mt-14 flex flex-wrap gap-3"><button type="button" onClick={() => setShowSizeChart(true)} className="eyebrow border border-foreground px-5 py-4 transition-colors duration-500 hover:bg-foreground hover:text-primary-foreground">View Size Chart</button><button type="button" onClick={() => { setCustomization(savedCustomization); setShowCustomize(true); }} className="eyebrow border border-border px-5 py-4 transition-colors duration-500 hover:border-foreground">{savedCustomization ? "Edit Customization" : "Customize"}</button></div><p className="mt-3 text-xs leading-relaxed text-muted-foreground">Rates may differ depending on the customization requested.</p>
           <div className="mt-12"><p className="eyebrow">Size</p><div className="mt-5 flex flex-wrap gap-7">{sizes.map((s) => <button key={s} onClick={() => setSize(s)} className={`text-sm tracking-[0.14em] transition-colors duration-500 ${size === s ? "text-foreground underline decoration-1 underline-offset-[6px]" : "text-muted-foreground hover:text-foreground"}`}>{s}</button>)}</div></div>
           <div className="mt-12"><p className="eyebrow">Quantity</p><div className="mt-5 flex items-center gap-7 text-sm"><button onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease quantity">—</button><span className="tracking-[0.14em]">{qty}</span><button onClick={() => setQty((q) => Math.min(9, q + 1))} aria-label="Increase quantity">+</button></div></div>
-          <button onClick={addToBag} className="lift eyebrow mt-14 w-full bg-foreground py-5 text-center !text-primary-foreground hover:bg-accent">Add to Bag</button>
+          <button onClick={addToBag} disabled={product.soldOut} className="lift eyebrow mt-14 w-full bg-foreground py-5 text-center !text-primary-foreground hover:bg-accent disabled:cursor-not-allowed disabled:bg-muted-foreground disabled:opacity-80">{product.soldOut ? "Sold Out" : "Add to Bag"}</button>
           <button onClick={addToBag} className="eyebrow link-underline mt-8 text-foreground">Add to Wishlist</button>
         </div>
       </div>
@@ -114,7 +115,7 @@ export function ProductHero({ product }: { product: ProductConfig }) {
       </div>}
       <div ref={endRef} />
       <div className={`fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/85 backdrop-blur-xl transition-all duration-700 ${showBar ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-full opacity-0"}`}>
-        <div className="shell flex items-center justify-between gap-6 py-4"><div className="min-w-0"><p className="font-serif text-xl font-light">{product.name}</p><p className="eyebrow mt-1 truncate">{colour} — {size} — ₹ {product.price.toLocaleString("en-IN")}</p></div><button onClick={addToBag} className="lift eyebrow shrink-0 bg-foreground px-8 py-4 !text-primary-foreground hover:bg-accent">Add to Bag</button></div>
+        <div className="shell flex items-center justify-between gap-6 py-4"><div className="min-w-0"><p className="font-serif text-xl font-light">{product.name}</p><p className="eyebrow mt-1 truncate">{colour} — {size} — ₹ {product.price.toLocaleString("en-IN")}</p></div><button onClick={addToBag} disabled={product.soldOut} className="lift eyebrow shrink-0 bg-foreground px-8 py-4 !text-primary-foreground hover:bg-accent disabled:cursor-not-allowed disabled:bg-muted-foreground disabled:opacity-80">{product.soldOut ? "Sold Out" : "Add to Bag"}</button></div>
       </div>
     </section>
   );
