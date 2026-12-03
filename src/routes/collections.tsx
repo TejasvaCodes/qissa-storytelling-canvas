@@ -13,6 +13,9 @@ import whMain from "../../WH main.jpeg";
 import hbhMain from "../../HBH main.jpeg";
 import hwhMain from "../../HWH main.jpeg";
 import bcwhMain from "../../BCWH main.png";
+import bfljMain from "../../BFLJ main.jpeg";
+import rfljMain from "../../RFLJ main.jpeg";
+import mfljMain from "../../MFLJ main.jpeg";
 
 export const Route = createFileRoute("/collections")({
   head: () => ({
@@ -38,6 +41,9 @@ const pieces = [
   { img: hbhMain, name: "Half black Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/mezzanotte-coat" as const },
   { img: hwhMain, name: "Half white Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/corso-overshirt" as const },
   { img: bcwhMain, name: "Black Waffle Henley", cat: "Henley", price: "₹ 952", mrp: 1400, discount: "32%", to: "/black-waffle-henley" as const },
+  { img: bfljMain, name: "Black Faux Leather Jacket", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/black-faux-leather-jacket" as const },
+  { img: rfljMain, name: "Red Faux Leather Jacket", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/red-faux-leather-jacket" as const },
+  { img: mfljMain, name: "Maroon Faux Leather Jacket", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/maroon-faux-leather-jacket" as const },
 ];
 
 function CollectionsPage() {
