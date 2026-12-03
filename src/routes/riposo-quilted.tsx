@@ -15,11 +15,9 @@ const product = {
   originalPrice: 1400,
   description: "A clean Henley essential designed for effortless everyday wear.",
   views: [
-    { src: main, alt: "Existing product photo — front" },
-    { src: back, alt: "Existing product photo — back" },
-    { src: stud, alt: "Studio photo" },
     { src: main, alt: "Black Henley — front" },
     { src: back, alt: "Black Henley — back" },
+    { src: stud, alt: "Black Henley — studio photo" },
     { src: pf1, alt: "Black Henley — professional photo 1" },
     { src: pf2, alt: "Black Henley — professional photo 2" },
   ],
