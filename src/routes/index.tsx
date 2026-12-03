@@ -114,21 +114,25 @@ function HomePage() {
         </section>
 
         <section className="m-0 w-full bg-onyx p-0">
-          <img
-            src={darkCinematicImage}
-            alt="QISSAA dark cinematic fashion campaign"
-            loading="lazy"
-            className="block h-auto w-full object-contain object-center"
-          />
+          <Link to="/red-faux-leather-jacket" aria-label="Shop Red Faux Leather Jacket" className="block">
+            <img
+              src={darkCinematicImage}
+              alt="QISSAA dark cinematic fashion campaign"
+              loading="lazy"
+              className="block h-auto w-full object-contain object-center"
+            />
+          </Link>
         </section>
 
         <section className="m-0 w-full bg-onyx p-0">
-          <img
-            src={goldenHourImage}
-            alt="QISSAA golden hour fashion campaign"
-            loading="lazy"
-            className="block h-auto w-full object-contain object-center"
-          />
+          <Link to="/notte-bomber" aria-label="Shop Marlboro Red Jacket" className="block">
+            <img
+              src={goldenHourImage}
+              alt="QISSAA golden hour fashion campaign"
+              loading="lazy"
+              className="block h-auto w-full object-contain object-center"
+            />
+          </Link>
         </section>
 
         <section className="m-0 w-full bg-onyx py-0 md:mt-0 md:py-0">
