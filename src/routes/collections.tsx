@@ -68,8 +68,11 @@ function CollectionsPage() {
             <div className="mt-0 grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
               {pieces.map((p) => (
                 <Link key={p.name} to={p.to} data-reveal className="reveal group">
-                  <div className="zoom-frame flex aspect-[3/4] w-full items-center justify-center overflow-hidden bg-transparent">
-                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "scale-[1.22]" : ""}`} />
+                  <div className={`zoom-frame relative flex aspect-[3/4] w-full items-center justify-center overflow-hidden bg-transparent ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "bg-black" : ""}`}>
+                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "scale-[1.22] opacity-45" : ""}`} />
+                    {(p.name === "Half black Henley" || p.name === "Half white Henley") && (
+                      <span className="absolute inset-0 flex items-center justify-center bg-black/15 font-sans text-sm font-semibold uppercase tracking-[0.28em] text-white">Sold Out</span>
+                    )}
                   </div>
                   <p className="font-serif mt-6 text-xl font-light">{p.name}</p>
                   <p className="eyebrow mt-2">{p.cat}</p>
