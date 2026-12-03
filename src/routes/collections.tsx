@@ -68,8 +68,8 @@ function CollectionsPage() {
             <div className="mt-0 grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
               {pieces.map((p) => (
                 <Link key={p.name} to={p.to} data-reveal className="reveal group">
-                  <div className="zoom-frame bg-transparent">
-                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className="block h-auto w-full object-contain" />
+                  <div className="zoom-frame flex aspect-[3/4] w-full items-center justify-center overflow-hidden bg-transparent">
+                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className="block h-full w-full object-contain" />
                   </div>
                   <p className="font-serif mt-6 text-xl font-light">{p.name}</p>
                   <p className="eyebrow mt-2">{p.cat}</p>
