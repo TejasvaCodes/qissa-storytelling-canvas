@@ -65,11 +65,36 @@ function CollectionsPage() {
 
         <section className="mt-24 md:mt-32">
           <div className="shell">
-            <div className="mt-0 grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
-              {pieces.map((p) => (
+            <div className="mb-12 md:mb-16">
+              <p data-reveal className="reveal eyebrow">01 · OUTERWEAR</p>
+              <h2 data-reveal className="reveal display mt-4 text-[2.4rem] md:text-[4rem]">Jackets</h2>
+            </div>
+            <div className="grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
+              {pieces.filter((p) => p.cat === "Jacket").map((p) => (
+                <Link key={p.name} to={p.to} data-reveal className="reveal group">
+                  <div className="zoom-frame relative flex aspect-[3/4] w-full items-center justify-center overflow-hidden bg-transparent">
+                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Porsche Green" ? "scale-[1.08]" : ""}`} />
+                  </div>
+                  <p className="font-serif mt-6 text-xl font-light">{p.name}</p>
+                  <p className="eyebrow mt-2">{p.cat}</p>
+                  <div className="mt-3 flex flex-wrap items-baseline gap-2 text-sm tracking-wide"><span className="text-muted-foreground line-through">₹ {p.mrp.toLocaleString("en-IN")}</span><span>{p.price}</span><span className="text-xs text-muted-foreground">{p.discount} OFF</span></div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="mt-32 md:mt-40">
+          <div className="shell">
+            <div className="mb-12 md:mb-16">
+              <p data-reveal className="reveal eyebrow">02 · EVERYDAY ESSENTIALS</p>
+              <h2 data-reveal className="reveal display mt-4 text-[2.4rem] md:text-[4rem]">Henleys</h2>
+            </div>
+            <div className="grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
+              {pieces.filter((p) => p.cat === "Henley").map((p) => (
                 <Link key={p.name} to={p.to} data-reveal className="reveal group">
                   <div className={`zoom-frame relative flex aspect-[3/4] w-full items-center justify-center overflow-hidden bg-transparent ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "bg-black" : ""}`}>
-                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "scale-[1.22] opacity-45" : p.name === "Porsche Green" ? "scale-[1.08]" : ""}`} />
+                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "scale-[1.22] opacity-45" : ""}`} />
                     {(p.name === "Half black Henley" || p.name === "Half white Henley") && (
                       <span className="absolute inset-0 flex items-center justify-center bg-black/15 font-sans text-sm font-semibold uppercase tracking-[0.28em] text-white">Sold Out</span>
                     )}
