@@ -107,23 +107,32 @@ function JournalPage() {
           {entries.map((entry, index) => (
             <article
               key={entry.number}
-              className={`shell grid gap-10 border-b border-border py-16 md:py-28 lg:grid-cols-12 lg:gap-16 ${index % 2 === 1 ? "" : ""}`}
+              className="shell grid gap-8 border-b border-border py-16 md:py-24 lg:grid-cols-12 lg:gap-10 xl:gap-14"
             >
-              <div data-reveal className="reveal lg:col-span-2">
+              <div
+                data-reveal
+                className={`reveal lg:col-span-2 ${index % 2 === 0 ? "lg:col-start-1" : "lg:col-start-1"}`}
+              >
                 <p className="font-serif text-4xl font-light">{entry.number}</p>
-                <p className="eyebrow mt-4">{entry.tag}</p>
+                <p className="eyebrow mt-4 max-w-[12ch]">{entry.tag}</p>
               </div>
 
-              <div data-reveal className="reveal zoom-frame bg-secondary lg:col-span-5">
+              <div
+                data-reveal
+                className={`reveal zoom-frame bg-secondary lg:col-span-6 ${index % 2 === 0 ? "lg:col-start-3 lg:row-start-1" : "lg:col-start-7 lg:row-start-1"}`}
+              >
                 <img
                   src={entry.image}
                   alt={entry.title}
                   loading="lazy"
-                  className="aspect-[4/5] w-full object-cover"
+                  className="aspect-[3/4] w-full object-cover"
                 />
               </div>
 
-              <div data-reveal className="reveal flex flex-col justify-center lg:col-span-4 lg:col-start-9">
+              <div
+                data-reveal
+                className={`reveal flex flex-col justify-center lg:col-span-4 ${index % 2 === 0 ? "lg:col-start-9 lg:row-start-1" : "lg:col-start-3 lg:row-start-1"}`}
+              >
                 <h2 className="display text-[2.4rem] leading-[1.05] md:text-[3.5rem]">
                   {entry.title}
                 </h2>
