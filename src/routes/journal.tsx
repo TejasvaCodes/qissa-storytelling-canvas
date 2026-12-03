@@ -6,7 +6,7 @@ import { useReveal } from "@/hooks/use-reveal";
 
 import heroMain from "@/assets/hero-main.jpg";
 import craftDark from "../../jornal 2.JPG";
-import lifeCity from "../../IMG_4562.JPG";
+import lifeCity from "../../red_leather_jacket_4k.png";
 import lifeMotion from "../../jornal 3.JPG";
 import lifeLegacy from "@/assets/life-legacy.jpg";
 
