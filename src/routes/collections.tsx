@@ -69,7 +69,7 @@ function CollectionsPage() {
               {pieces.map((p) => (
                 <Link key={p.name} to={p.to} data-reveal className="reveal group">
                   <div className="zoom-frame flex aspect-[3/4] w-full items-center justify-center overflow-hidden bg-transparent">
-                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className="block h-full w-full object-contain" />
+                    <img src={p.img} alt={`${p.name} — ${p.cat}`} loading="lazy" className={`block h-full w-full object-contain transition-transform duration-500 ${p.name === "Half black Henley" || p.name === "Half white Henley" ? "scale-[1.22]" : ""}`} />
                   </div>
                   <p className="font-serif mt-6 text-xl font-light">{p.name}</p>
                   <p className="eyebrow mt-2">{p.cat}</p>
