@@ -6,24 +6,24 @@ import pf1 from "../../MFLJ pf1.jpeg";
 
 const product = {
   id: "maroon-faux-leather-jacket",
-  name: "Maroon Faux Leather Jacket",
+  name: "Oxblood Faux",
   category: "Jacket",
   number: "12",
   price: 1199,
   originalPrice: 1713,
   description: "A rich maroon faux leather jacket that adds depth and character to your everyday wardrobe.",
   views: [
-    { src: stud, alt: "Maroon Faux Leather Jacket — studio" },
-    { src: pf1, alt: "Maroon Faux Leather Jacket — alternate view" },
-    { src: main, alt: "Maroon Faux Leather Jacket — additional view" },
+    { src: stud, alt: "Oxblood Faux — studio" },
+    { src: pf1, alt: "Oxblood Faux — alternate view" },
+    { src: main, alt: "Oxblood Faux — additional view" },
   ],
 };
 
 export const Route = createFileRoute("/maroon-faux-leather-jacket")({
   head: () => ({ meta: [
-    { title: "Maroon Faux Leather Jacket — QISSAA" },
-    { name: "description", content: "Maroon Faux Leather Jacket by QISSAA. A distinctive everyday layer." },
-    { property: "og:title", content: "Maroon Faux Leather Jacket — QISSAA" },
+    { title: "Oxblood Faux — QISSAA" },
+    { name: "description", content: "Oxblood Faux by QISSAA. A distinctive everyday layer." },
+    { property: "og:title", content: "Oxblood Faux — QISSAA" },
     { property: "og:type", content: "product" },
   ] }),
   component: () => <ProductPage product={product} />,
