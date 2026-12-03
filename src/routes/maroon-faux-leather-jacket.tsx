@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProductPage } from "@/components/qissa/product-page";
 import main from "../../MFLJ main.jpeg";
+import stud from "../../MFLJ stud.jpeg";
+import pf1 from "../../MFLJ pf1.jpeg";
 
 const product = {
   id: "maroon-faux-leather-jacket",
@@ -11,7 +13,9 @@ const product = {
   originalPrice: 1713,
   description: "A rich maroon faux leather jacket that adds depth and character to your everyday wardrobe.",
   views: [
-    { src: main, alt: "Maroon Faux Leather Jacket — front" },
+    { src: stud, alt: "Maroon Faux Leather Jacket — studio" },
+    { src: pf1, alt: "Maroon Faux Leather Jacket — alternate view" },
+    { src: main, alt: "Maroon Faux Leather Jacket — additional view" },
   ],
 };
 
