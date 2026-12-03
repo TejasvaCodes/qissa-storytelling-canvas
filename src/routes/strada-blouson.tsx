@@ -14,11 +14,9 @@ const product = {
   originalPrice: 4300,
   description: "A statement jacket designed to bring character to your everyday look.",
   views: [
-    { src: main, alt: "Existing product photo — front" },
-    { src: back, alt: "Existing product photo — back" },
-    { src: stud, alt: "Studio photo" },
     { src: main, alt: "Porsche Green Jacket — front" },
     { src: back, alt: "Porsche Green Jacket — back" },
+    { src: stud, alt: "Porsche Green Jacket — studio photo" },
     { src: pf1, alt: "Porsche Green Jacket — professional photo 1" },
   ],
 };
