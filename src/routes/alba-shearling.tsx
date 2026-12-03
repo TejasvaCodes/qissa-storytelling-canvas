@@ -15,11 +15,9 @@ const product = {
   originalPrice: 4100,
   description: "A statement jacket designed to bring character to your everyday look.",
   views: [
-    { src: main, alt: "Existing product photo — front" },
-    { src: back, alt: "Existing product photo — back" },
-    { src: stud, alt: "Studio photo" },
     { src: main, alt: "Black Ferrari Jacket — front" },
     { src: back, alt: "Black Ferrari Jacket — back" },
+    { src: stud, alt: "Black Ferrari Jacket — studio photo" },
     { src: pf1, alt: "Black Ferrari Jacket — professional photo 1" },
     { src: pf2, alt: "Black Ferrari Jacket — professional photo 2" },
   ],
