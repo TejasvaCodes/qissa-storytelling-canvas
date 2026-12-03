@@ -16,6 +16,7 @@ import img4600 from "../../IMG_4600.JPG";
 import darkCinematicImage from "../../exact_dark_cinematic_photo_4k.png";
 import vikramImage from "../../vikram.png";
 import goldenHourImage from "../../hero_golden_hour_4k.png";
+import porscheRooftopImage from "../../porsche_rooftop_portrait_4k.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -133,6 +134,15 @@ function HomePage() {
               className="block h-auto w-full object-contain object-center"
             />
           </Link>
+        </section>
+
+        <section className="m-0 w-full bg-onyx p-0">
+          <img
+            src={porscheRooftopImage}
+            alt="QISSAA Porsche rooftop fashion campaign"
+            loading="lazy"
+            className="block h-auto w-full object-contain object-center"
+          />
         </section>
 
         <section className="m-0 w-full bg-onyx py-0 md:mt-0 md:py-0">
