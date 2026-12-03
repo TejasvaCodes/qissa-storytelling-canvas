@@ -13,6 +13,7 @@ import bhMain from "../../BH main.jpeg";
 import ferrariFront from "../../Ferrari-front-high-resolution.jpg";
 import adfrrImage from "../../adfrr.JPG";
 import img4600 from "../../IMG_4600.JPG";
+import darkCinematicImage from "../../exact_dark_cinematic_photo_4k.png";
 import vikramImage from "../../vikram.png";
 
 export const Route = createFileRoute("/")({
@@ -109,6 +110,15 @@ function HomePage() {
               className="absolute inset-0 h-full w-full object-cover object-center"
             />
           </Link>
+        </section>
+
+        <section className="m-0 w-full bg-onyx p-0">
+          <img
+            src={darkCinematicImage}
+            alt="QISSAA dark cinematic fashion campaign"
+            loading="lazy"
+            className="block h-auto w-full object-contain object-center"
+          />
         </section>
 
         <section className="m-0 w-full bg-onyx py-0 md:mt-0 md:py-0">
