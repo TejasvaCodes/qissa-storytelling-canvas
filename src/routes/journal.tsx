@@ -5,9 +5,9 @@ import { Footer, Newsletter } from "@/components/qissa/sections";
 import { useReveal } from "@/hooks/use-reveal";
 
 import heroMain from "@/assets/hero-main.jpg";
-import craftDark from "@/assets/craft-dark.jpg";
+import craftDark from "../../jornal 2.JPG";
 import lifeCity from "@/assets/life-city.jpg";
-import lifeMotion from "@/assets/life-motion.jpg";
+import lifeMotion from "../../jornal 3.JPG";
 import lifeLegacy from "@/assets/life-legacy.jpg";
 
 export const Route = createFileRoute("/journal")({
