@@ -76,7 +76,7 @@ function JournalPage() {
               data-reveal
               className="reveal display mt-8 max-w-[10ch] text-[4.4rem] leading-[0.88] text-background md:text-[8.5rem]"
             >
-              Wear your story.
+              Weave your dreams.
             </h1>
             <div className="mt-14 flex flex-wrap items-end justify-between gap-10 border-t border-background/20 pt-7">
               <p data-reveal className="reveal max-w-[48ch] leading-[1.9] text-background/70">
