@@ -15,6 +15,7 @@ import adfrrImage from "../../adfrr.JPG";
 import img4600 from "../../IMG_4600.JPG";
 import darkCinematicImage from "../../exact_dark_cinematic_photo_4k.png";
 import vikramImage from "../../vikram.png";
+import goldenHourImage from "../../hero_golden_hour_4k.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -116,6 +117,15 @@ function HomePage() {
           <img
             src={darkCinematicImage}
             alt="QISSAA dark cinematic fashion campaign"
+            loading="lazy"
+            className="block h-auto w-full object-contain object-center"
+          />
+        </section>
+
+        <section className="m-0 w-full bg-onyx p-0">
+          <img
+            src={goldenHourImage}
+            alt="QISSAA golden hour fashion campaign"
             loading="lazy"
             className="block h-auto w-full object-contain object-center"
           />
