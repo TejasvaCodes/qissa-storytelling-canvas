@@ -1,5 +1,5 @@
 import { Link, useLocation } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useCart } from "@/lib/cart";
 
 const left = [
@@ -12,6 +12,20 @@ const left = [
 export function Nav() {
   const { pathname } = useLocation();
   const isHome = pathname === "/";
+  const isJournal = pathname === "/journal";
+  const [journalHeroVisible, setJournalHeroVisible] = useState(isJournal);
+  useEffect(() => {
+    if (!isJournal) return;
+    const hero = document.getElementById("journal-hero");
+    if (!hero) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setJournalHeroVisible(entry.isIntersecting),
+      { threshold: 0 },
+    );
+    observer.observe(hero);
+    return () => observer.disconnect();
+  }, [isJournal]);
+  const logoIsWhite = isHome || (isJournal && journalHeroVisible);
   const navColor = isHome ? "text-white" : "text-black";
   const navBorder = isHome ? "border-white/80" : "border-black/80";
   const navLine = isHome ? "bg-white" : "bg-black";
@@ -52,7 +66,7 @@ export function Nav() {
         <Link
           to="/"
           aria-label="QISSAA home"
-          className="pointer-events-auto absolute left-1/2 top-5 flex -translate-x-1/2 flex-col items-center text-center text-black md:top-7"
+          className={"pointer-events-auto absolute left-1/2 top-5 flex -translate-x-1/2 flex-col items-center text-center transition-colors duration-300 md:top-7 " + (logoIsWhite ? "text-white" : "text-black")}
         >
           <span className="block whitespace-nowrap font-serif text-[3.975rem] leading-none tracking-[-0.075em] md:text-[4.5rem]">QISSAA</span>
         </Link>
