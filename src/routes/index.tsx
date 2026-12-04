@@ -5,7 +5,7 @@ import { Footer, Newsletter } from "@/components/qissa/sections";
 import { useReveal } from "@/hooks/use-reveal";
 
 import prfrHero from "../../prfr.png";
-import crocImage from "../../CROC.png";
+import img4671 from "../../IMG_4671.JPG";
 import bcjMain from "../../BCJ main.jpeg";
 import bfjMain from "../../BFJ main.jpeg";
 import mrjMain from "../../MRJ main.jpeg";
@@ -13,18 +13,21 @@ import bhMain from "../../BH main.jpeg";
 import ferrariFront from "../../Ferrari-front-high-resolution.jpg";
 import adfrrImage from "../../adfrr.JPG";
 import img4600 from "../../IMG_4600.JPG";
+import darkCinematicImage from "../../exact_dark_cinematic_photo_4k.png";
 import vikramImage from "../../vikram.png";
+import goldenHourImage from "../../hero_golden_hour_4k.png";
+import porscheRooftopImage from "../../portrait_2k.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "QISSAA — Wear Your Story." },
+      { title: "QISSAA — Weave Your Dreams." },
       {
         name: "description",
         content:
           "QISSAA makes leather outerwear in limited numbers — cut by hand, made to be lived in. Discover the Autumn/Winter collection.",
       },
-      { property: "og:title", content: "QISSAA — Wear Your Story." },
+      { property: "og:title", content: "QISSAA — Weave Your Dreams." },
       {
         property: "og:description",
         content:
@@ -111,16 +114,47 @@ function HomePage() {
           </Link>
         </section>
 
-        <section className="m-0 w-full bg-onyx py-0 md:mt-0 md:py-0">
-          <div className="grid min-h-[100svh] items-center gap-0 lg:grid-cols-2 lg:gap-0">
-            <div data-reveal className="reveal zoom-frame m-0 flex h-[100svh] w-full items-center justify-start overflow-hidden">
+        <section className="m-0 w-full bg-onyx p-0">
+          <Link to="/red-faux-leather-jacket" aria-label="Shop Red Faux Leather Jacket" className="block">
+            <img
+              src={darkCinematicImage}
+              alt="QISSAA dark cinematic fashion campaign"
+              loading="lazy"
+              className="block h-auto w-full object-contain object-center"
+            />
+          </Link>
+        </section>
+
+        <section className="m-0 w-full bg-onyx p-0">
+          <Link to="/notte-bomber" aria-label="Shop Marlboro Red Jacket" className="block">
+            <img
+              src={goldenHourImage}
+              alt="QISSAA golden hour fashion campaign"
+              loading="lazy"
+              className="block h-auto w-full object-contain object-center"
+            />
+          </Link>
+        </section>
+
+        <section className="m-0 w-full bg-onyx p-0">
+          <img
+            src={porscheRooftopImage}
+            alt="QISSAA Porsche rooftop fashion campaign"
+            loading="lazy"
+            className="block h-auto w-full object-contain object-center"
+          />
+        </section>
+
+        <section className="m-0 w-full bg-onyx px-0 py-[100px]">
+          <div className="grid items-center gap-0 lg:grid-cols-2 lg:gap-0">
+            <div data-reveal className="reveal zoom-frame m-0 w-full overflow-hidden">
               <img
-                src={crocImage}
-                alt="Close-up of QISSAA black crocodile leather"
+                src={img4671}
+                alt="QISSAA fashion campaign portrait"
                 loading="lazy"
                 width={1200}
                 height={1500}
-                className="block h-full max-h-[100svh] w-full object-contain object-left"
+                className="block h-auto w-full object-contain object-left"
               />
             </div>
             <div data-reveal className="reveal px-8 py-12 md:px-12 lg:pr-16">

@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProductPage } from "@/components/qissa/product-page";
 import main from "../../BCWH main.png";
+import stud from "../../BWH stud.png";
 import back from "../../BCWH back.png";
 
 const product = {
@@ -8,12 +9,13 @@ const product = {
   name: "Black Waffle Henley",
   category: "Henley",
   number: "09",
-  price: 952,
-  originalPrice: 1400,
+  price: 800,
+  originalPrice: 1143,
   description: "A textured waffle-knit Henley designed for effortless everyday wear.",
   views: [
     { src: main, alt: "Black Waffle Henley — front" },
     { src: back, alt: "Black Waffle Henley — back" },
+    { src: stud, alt: "Black Waffle Henley — studio photo" },
   ],
 };
 

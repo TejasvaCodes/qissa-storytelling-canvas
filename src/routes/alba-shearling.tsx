@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProductPage } from "@/components/qissa/product-page";
 import main from "../../BFJ main.jpeg";
+import stud from "../../BFJ stud.png";
 import back from "../../BFJ back.jpeg";
 import pf1 from "../../BFJ pf1.jpeg";
 import pf2 from "../../BFJ pf2.jpeg";
@@ -16,6 +17,7 @@ const product = {
   views: [
     { src: main, alt: "Black Ferrari Jacket — front" },
     { src: back, alt: "Black Ferrari Jacket — back" },
+    { src: stud, alt: "Black Ferrari Jacket — studio photo" },
     { src: pf1, alt: "Black Ferrari Jacket — professional photo 1" },
     { src: pf2, alt: "Black Ferrari Jacket — professional photo 2" },
   ],

@@ -4,10 +4,10 @@ import { Nav } from "@/components/qissa/nav";
 import { Footer, Newsletter } from "@/components/qissa/sections";
 import { useReveal } from "@/hooks/use-reveal";
 
-import heroMain from "@/assets/hero-main.jpg";
-import craftDark from "@/assets/craft-dark.jpg";
-import lifeCity from "@/assets/life-city.jpg";
-import lifeMotion from "@/assets/life-motion.jpg";
+import heroMain from "../../red_leather_jacket_4k.png";
+import craftDark from "../../jornal 2.JPG";
+import lifeCity from "../../IMG_4562.JPG";
+import lifeMotion from "../../jornal 3.JPG";
 import lifeLegacy from "@/assets/life-legacy.jpg";
 
 export const Route = createFileRoute("/journal")({
@@ -60,7 +60,7 @@ function JournalPage() {
 
       <main>
         {/* Hero */}
-        <section className="relative min-h-screen bg-onyx text-background">
+        <section id="journal-hero" className="relative min-h-screen bg-onyx text-background">
           <img
             src={heroMain}
             alt="QISSAA campaign"
@@ -76,7 +76,7 @@ function JournalPage() {
               data-reveal
               className="reveal display mt-8 max-w-[10ch] text-[4.4rem] leading-[0.88] text-background md:text-[8.5rem]"
             >
-              Wear your story.
+              Weave your dreams.
             </h1>
             <div className="mt-14 flex flex-wrap items-end justify-between gap-10 border-t border-background/20 pt-7">
               <p data-reveal className="reveal max-w-[48ch] leading-[1.9] text-background/70">
@@ -107,27 +107,30 @@ function JournalPage() {
           {entries.map((entry, index) => (
             <article
               key={entry.number}
-              className={`shell grid gap-10 border-b border-border py-16 md:py-28 lg:grid-cols-12 lg:gap-16 ${index % 2 === 1 ? "" : ""}`}
+              className="grid border-b border-border [&+article]:mt-[75px] lg:min-h-[760px] lg:grid-cols-2"
             >
-              <div data-reveal className="reveal lg:col-span-2">
-                <p className="font-serif text-4xl font-light">{entry.number}</p>
-                <p className="eyebrow mt-4">{entry.tag}</p>
-              </div>
-
-              <div data-reveal className="reveal zoom-frame bg-secondary lg:col-span-5">
+              <div
+                data-reveal
+                className={`reveal zoom-frame bg-secondary ${index % 2 === 0 ? "lg:col-start-1 lg:row-start-1" : "lg:col-start-2 lg:row-start-1"}`}
+              >
                 <img
                   src={entry.image}
                   alt={entry.title}
                   loading="lazy"
-                  className="aspect-[4/5] w-full object-cover"
+                  className="aspect-[4/5] w-full object-cover lg:h-full lg:aspect-auto"
                 />
               </div>
 
-              <div data-reveal className="reveal flex flex-col justify-center lg:col-span-4 lg:col-start-9">
+              <div
+                data-reveal
+                className={`reveal flex flex-col justify-center px-8 py-16 md:px-16 lg:px-[10%] lg:py-24 ${index % 2 === 0 ? "lg:col-start-2 lg:row-start-1" : "lg:col-start-1 lg:row-start-1"}`}
+              >
+                <p className="font-serif text-4xl font-light">{entry.number}</p>
+                <p className="eyebrow mt-4 mb-12 max-w-[12ch]">{entry.tag}</p>
                 <h2 className="display text-[2.4rem] leading-[1.05] md:text-[3.5rem]">
                   {entry.title}
                 </h2>
-                <p className="mt-8 leading-[1.9] text-muted-foreground">{entry.body}</p>
+                <p className="mt-8 max-w-[42ch] leading-[1.9] text-muted-foreground">{entry.body}</p>
                 <a href="#top" className="eyebrow link-underline mt-10 w-fit text-foreground">
                   {entry.label}
                 </a>

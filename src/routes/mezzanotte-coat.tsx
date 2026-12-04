@@ -8,8 +8,9 @@ const product = {
   name: "Half black Henley",
   category: "Henley",
   number: "07",
-  price: 952,
-  originalPrice: 1400,
+  price: 800,
+  originalPrice: 1143,
+  soldOut: true,
   description: "A short-sleeve Henley essential for easy, everyday styling.",
   views: [
     { src: main, alt: "Half Black Henley — front" },

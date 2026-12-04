@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProductPage } from "@/components/qissa/product-page";
 import main from "../../WH main.jpeg";
+import stud from "../../WH stud.png";
 import back from "../../WH back.jpeg";
 import pf1 from "../../WH pf1.jpeg";
 
@@ -9,12 +10,13 @@ const product = {
   name: "White Henley",
   category: "Henley",
   number: "06",
-  price: 952,
-  originalPrice: 1400,
+  price: 800,
+  originalPrice: 1143,
   description: "A clean Henley essential designed for effortless everyday wear.",
   views: [
     { src: main, alt: "White Henley — front" },
     { src: back, alt: "White Henley — back" },
+    { src: stud, alt: "White Henley — studio photo" },
     { src: pf1, alt: "White Henley — professional photo 1" },
   ],
 };
