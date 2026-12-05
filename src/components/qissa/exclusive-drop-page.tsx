@@ -19,6 +19,8 @@ export function ExclusiveDropPage({ drop }: { drop: ExclusiveDrop }) {
   const [size, setSize] = useState("M");
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
+  const [showSizeChart, setShowSizeChart] = useState(false);
+  const [sizeChartUnit, setSizeChartUnit] = useState<"inches" | "cm">("inches");
   const { addItem, itemCount } = useCart();
   const image = view === "front" ? drop.front : drop.back;
 
@@ -71,9 +73,9 @@ export function ExclusiveDropPage({ drop }: { drop: ExclusiveDrop }) {
             <p className="mt-8 max-w-[38ch] text-sm leading-7 text-white/60">{drop.note}</p>
 
             <div className="mt-12">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-4">
                 <p className="text-[9px] tracking-[0.25em]">SELECT SIZE</p>
-                <span className="text-[9px] tracking-[0.15em] text-white/40">SIZE GUIDE COMING SOON</span>
+                <button type="button" onClick={() => setShowSizeChart(true)} className="border-b border-[#c8a98b]/60 pb-1 text-[9px] tracking-[0.15em] text-[#c8a98b] transition-colors hover:text-[#eee9e2]">VIEW SIZE GUIDE ↗</button>
               </div>
               <div className="mt-5 grid grid-cols-6 gap-2">
                 {sizes.map((s) => <button key={s} type="button" onClick={() => setSize(s)} aria-pressed={size === s} className={`h-12 border text-[10px] tracking-[0.12em] transition-colors ${size === s ? "border-[#eee9e2] bg-[#eee9e2] text-[#090909]" : "border-white/20 text-white/65 hover:border-white/60"}`}>{s}</button>)}
@@ -103,6 +105,31 @@ export function ExclusiveDropPage({ drop }: { drop: ExclusiveDrop }) {
           </section>
         </div>
       </main>
+      {showSizeChart && <div className="fixed inset-0 z-[80] flex items-center justify-center overflow-y-auto bg-black/85 p-3 backdrop-blur-sm sm:p-5" role="presentation" onClick={() => setShowSizeChart(false)}>
+        <section role="dialog" aria-modal="true" aria-labelledby="aujla-size-chart-title" className="relative my-auto w-full max-w-4xl border border-[#c8a98b]/35 bg-[#101010] text-[#eee9e2] shadow-2xl shadow-black/60" onClick={(event) => event.stopPropagation()}>
+          <button type="button" aria-label="Close size guide" onClick={() => setShowSizeChart(false)} className="absolute right-4 top-3 z-10 text-3xl leading-none text-white/45 transition-colors hover:text-white">×</button>
+          <div className="border-b border-white/10 px-4 pb-6 pt-8 text-center sm:px-7 sm:pt-10">
+            <p className="font-serif text-4xl tracking-[-0.06em] sm:text-5xl">QISSAA</p>
+            <p className="mt-2 text-[8px] tracking-[0.38em] text-[#c8a98b]">THE AUJLA EDIT · EXCLUSIVE CAPSULE</p>
+            <h2 id="aujla-size-chart-title" className="mt-6 text-[11px] font-medium tracking-[0.38em] sm:text-sm">SIZE GUIDE</h2>
+            <p className="mt-2 text-[10px] tracking-[0.12em] text-white/45">FIND YOUR FIT</p>
+            <div className="mx-auto mt-5 inline-flex overflow-hidden border border-white/20">
+              <button type="button" onClick={() => setSizeChartUnit("inches")} aria-pressed={sizeChartUnit === "inches"} className={`min-w-24 px-5 py-2 text-[9px] tracking-[0.18em] transition-colors sm:min-w-28 ${sizeChartUnit === "inches" ? "bg-[#c8a98b] text-[#090909]" : "text-white/60 hover:text-white"}`}>INCHES</button>
+              <button type="button" onClick={() => setSizeChartUnit("cm")} aria-pressed={sizeChartUnit === "cm"} className={`min-w-24 border-l border-white/20 px-5 py-2 text-[9px] tracking-[0.18em] transition-colors sm:min-w-28 ${sizeChartUnit === "cm" ? "bg-[#c8a98b] text-[#090909]" : "text-white/60 hover:text-white"}`}>CM</button>
+            </div>
+          </div>
+          <div className="px-3 pb-7 pt-5 sm:px-6 sm:pb-9">
+            <div className="overflow-x-auto border border-white/10">
+              <table className="w-full min-w-[520px] border-collapse text-center">
+                <thead className="bg-[#c8a98b] text-[#090909]"><tr><th className="px-3 py-3 text-left text-[10px] font-medium tracking-[0.16em] sm:px-5 sm:py-4">SIZE</th><th className="px-2 py-3 text-[10px] font-medium tracking-[0.12em] sm:py-4">CHEST</th><th className="px-3 py-3 text-[10px] font-medium tracking-[0.12em] sm:py-4">SHOULDER</th><th className="px-3 py-3 text-[10px] font-medium tracking-[0.12em] sm:py-4">LENGTH</th></tr></thead>
+                <tbody>{[["XS",38,18,25],["S",40,19,25.5],["M",42,20,26],["L",44,21,26.5],["XL",46,22,27],["XXL",48,23,27.5]].map((row, index) => <tr key={row[0]} className={index % 2 === 0 ? "bg-white/[0.06]" : "bg-[#101010]"}><th className="px-3 py-3 text-left font-serif text-base font-normal text-[#c8a98b] sm:px-5 sm:py-4 sm:text-lg">{row[0]}</th>{row.slice(1).map((value, i) => <td key={i} className="px-2 py-3 text-xs text-white/75 sm:py-4 sm:text-sm">{sizeChartUnit === "cm" ? (Number(value) * 2.54).toFixed(1) : value}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-center text-[9px] leading-relaxed tracking-[0.08em] text-white/40">GARMENT MEASUREMENTS · {sizeChartUnit === "inches" ? "ALL VALUES IN INCHES" : "ALL VALUES IN CENTIMETRES (CM)"}</p>
+            <p className="mt-2 text-center text-[9px] tracking-[0.08em] text-white/35">Measurements may vary slightly due to manual measurement.</p>
+          </div>
+        </section>
+      </div>}
       <footer className="border-t border-white/10 px-5 py-8 text-center text-[9px] tracking-[0.28em] text-white/35">QISSAA © THE AUJLA EDIT</footer>
     </div>
   );
