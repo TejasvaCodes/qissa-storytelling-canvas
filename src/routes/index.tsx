@@ -56,7 +56,7 @@ function AujlaEditPage() {
       </header>
 
       <main className="pt-[72px]">
-        <section className="relative flex min-h-[590px] items-center overflow-hidden md:min-h-[640px]">
+        <section className="relative flex h-[calc(100svh-72px)] min-h-[calc(100svh-72px)] items-center overflow-hidden">
           <img src={heroImage} alt="AUJLA EDIT campaign visual" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-black/10" />
           <div className="relative z-10 mx-auto w-full max-w-[1800px] px-7 py-24 md:px-[6.5%]">
