@@ -92,7 +92,7 @@ function CollectionsPage() {
                     <span className="absolute left-4 top-4 border border-white/35 bg-black/65 px-3 py-2 text-[8px] tracking-[0.2em] text-white">DROP {drop.number}</span>
                     <span className="absolute bottom-4 right-4 bg-black/75 px-3 py-2 text-[8px] tracking-[0.2em] text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">DISCOVER ↗</span>
                   </div>
-                  <p className="font-serif mt-6 text-xl font-light">{drop.name</p>
+                  <p className="font-serif mt-6 text-xl font-light">{drop.name}</p>
                   <p className="eyebrow mt-2">THE AUJLA EDIT · EXCLUSIVE TEE</p>
                   <div className="mt-3 flex flex-wrap items-baseline gap-2 text-sm tracking-wide"><span>₹ 799</span><span className="text-xs text-muted-foreground">LIMITED CAPSULE</span></div>
                 </Link>
