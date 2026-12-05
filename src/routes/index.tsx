@@ -67,11 +67,6 @@ function AujlaEditPage() {
         <section className="relative flex h-[calc(100svh-72px)] min-h-[calc(100svh-72px)] items-center overflow-hidden">
           <img src={heroImage} alt="AUJLA EDIT campaign visual" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-black/10" />
-          <div className="relative z-10 mx-auto flex w-full max-w-[1800px] justify-start px-7 py-24 md:px-[6.5%]">
-            <a href="#the-drop" className="inline-flex min-w-[250px] items-center justify-between border border-[#eee7df]/80 px-7 py-3 text-[10px] tracking-[0.2em] text-[#eee7df] transition-colors hover:bg-[#eee7df] hover:text-black md:min-w-[267px]">
-              SHOP THE COLLECTION <span className="text-lg leading-none">→</span>
-            </a>
-          </div>
         </section>
 
         <section id="the-drop" className="scroll-mt-[72px] bg-[#0b0b0b] px-5 pb-12 pt-10 md:px-10 md:pb-16 md:pt-12">
