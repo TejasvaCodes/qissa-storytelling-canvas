@@ -67,13 +67,8 @@ function AujlaEditPage() {
         <section className="relative flex h-[calc(100svh-72px)] min-h-[calc(100svh-72px)] items-center overflow-hidden">
           <img src={heroImage} alt="AUJLA EDIT campaign visual" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-black/10" />
-          <div className="relative z-10 mx-auto w-full max-w-[1800px] px-7 py-24 md:px-[6.5%]">
-            <p className="text-[10px] tracking-[0.55em] text-[#eee7df] md:text-xs">NEW CAPSULE</p>
-            <h1 className="mt-7 max-w-[620px] font-serif text-[3.4rem] italic leading-[0.91] tracking-[-0.055em] text-[#eee7df] md:text-[5.6rem]">
-              The<br />Rolling Loud<br />Collection
-            </h1>
-            <p className="mt-7 text-[10px] tracking-[0.42em] text-[#eee7df] md:text-xs">EXCLUSIVE FOR AUJLAHOLICS</p>
-            <a href="#the-drop" className="mt-9 inline-flex min-w-[250px] items-center justify-between border border-[#eee7df]/80 px-7 py-3 text-[10px] tracking-[0.2em] transition-colors hover:bg-[#eee7df] hover:text-black md:min-w-[267px]">
+          <div className="relative z-10 mx-auto flex w-full max-w-[1800px] justify-start px-7 py-24 md:px-[6.5%]">
+            <a href="#the-drop" className="inline-flex min-w-[250px] items-center justify-between border border-[#eee7df]/80 px-7 py-3 text-[10px] tracking-[0.2em] text-[#eee7df] transition-colors hover:bg-[#eee7df] hover:text-black md:min-w-[267px]">
               SHOP THE COLLECTION <span className="text-lg leading-none">→</span>
             </a>
           </div>
