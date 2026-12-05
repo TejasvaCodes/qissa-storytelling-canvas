@@ -88,7 +88,7 @@ function CollectionsPage() {
               {exclusiveDrops.map((drop) => (
                 <Link key={drop.number} to={drop.to} data-reveal className="reveal group">
                   <div className="zoom-frame relative aspect-[3/4] w-full overflow-hidden bg-transparent">
-                    <img src={drop.img} alt={drop.name} loading="lazy" className="block h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]" />
+                    <img src={drop.img} alt={drop.name} loading="lazy" className="block h-full w-full scale-[1.16] object-cover object-center transition-transform duration-500 group-hover:scale-[1.2]" />
                     <span className="absolute bottom-4 right-4 bg-black/75 px-3 py-2 text-[8px] tracking-[0.2em] text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">DISCOVER ↗</span>
                   </div>
                   <p className="font-serif mt-6 text-xl font-light">{drop.name}</p>
