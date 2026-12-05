@@ -66,7 +66,6 @@ function AujlaEditPage() {
       <main className="pt-[72px]">
         <section className="relative flex h-[calc(100svh-72px)] min-h-[calc(100svh-72px)] items-center overflow-hidden">
           <img src={heroImage} alt="AUJLA EDIT campaign visual" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-center" />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/45 to-black/10" />
         </section>
 
         <section id="the-drop" className="scroll-mt-[72px] bg-[#0b0b0b] px-5 pb-12 pt-10 md:px-10 md:pb-16 md:pt-12">
