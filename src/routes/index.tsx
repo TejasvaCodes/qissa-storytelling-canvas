@@ -54,22 +54,13 @@ function AujlaEditPage() {
             <a href="#the-drop" className="border-b border-[#eee7df] pb-1 transition-opacity hover:opacity-60">Rolling Loud</a>
             <Link to="/journal" className="transition-opacity hover:opacity-60">Journal</Link>
           </nav>
-          <div className="flex items-center gap-4 md:gap-7">
-            <button type="button" aria-label="Search" className="transition-opacity hover:opacity-60"><SearchIcon /></button>
-            <Link to="/account" aria-label="Account" className="transition-opacity hover:opacity-60"><AccountIcon /></Link>
-            <Link to="/bag" aria-label="Shopping bag" className="transition-opacity hover:opacity-60"><BagIcon /></Link>
-          </div>
+          <Link to="/original-qissaa" className="text-[9.6px] tracking-[0.16em] text-[#eee7df] transition-opacity hover:opacity-60 md:text-[10.4px]">CONTINUE ON MAIN SITE ↗</Link>
         </div>
       </header>
 
       <main className="pt-[72px]">
         <section className="relative flex h-[calc(100svh-72px)] min-h-[calc(100svh-72px)] items-center overflow-hidden">
           <img src={heroImage} alt="AUJLA EDIT campaign visual" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-center" />
-          <div className="absolute bottom-8 right-6 z-10 md:bottom-12 md:right-12">
-            <Link to="/original-qissaa" className="inline-flex items-center gap-5 border border-[#eee7df]/70 bg-[#0b0b0b]/55 px-6 py-4 text-[12px] tracking-[0.2em] text-[#eee7df] backdrop-blur-sm transition-colors hover:bg-[#eee7df] hover:text-[#0b0b0b] md:px-8 md:py-5 md:text-sm">
-              VISIT THE ORIGINAL SITE <span className="text-lg leading-none">↗</span>
-            </Link>
-          </div>
         </section>
 
         <section id="the-drop" className="scroll-mt-[72px] bg-[#0b0b0b] px-5 pb-12 pt-10 md:px-10 md:pb-16 md:pt-12">
