@@ -48,10 +48,11 @@ export function ExclusiveDropPage({ drop }: { drop: ExclusiveDrop }) {
 
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(340px,.8fr)] lg:gap-20">
           <section>
-            <div className="relative flex min-h-[520px] items-center justify-center overflow-hidden border border-white/[0.07] bg-[#111] md:min-h-[760px]">
-              <img src={image} alt={`${drop.name} — ${view} view`} className="h-full max-h-[860px] w-full object-contain" />
-              <span className="absolute left-5 top-5 text-[9px] tracking-[0.28em] text-white/50">QISSAA ARCHIVE / 00${drop.number}</span>
-              <span className="absolute bottom-5 right-5 text-[9px] tracking-[0.2em] text-white/45">01 — 02</span>
+            <div className="relative flex h-[min(78vh,860px)] min-h-[520px] items-center justify-center overflow-hidden border border-white/[0.07] bg-[#111] md:min-h-[760px]">
+              <img src={image} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-35 blur-2xl" />
+              <img src={image} alt={`${drop.name} — ${view} view`} className="relative z-10 h-full w-full object-contain p-2 md:p-4" />
+              <span className="absolute left-5 top-5 z-20 text-[9px] tracking-[0.28em] text-white/50">QISSAA ARCHIVE / 00${drop.number}</span>
+              <span className="absolute bottom-5 right-5 z-20 text-[9px] tracking-[0.2em] text-white/45">01 — 02</span>
             </div>
             <div className="mt-4 flex gap-3">
               <button type="button" onClick={() => setView("front")} aria-pressed={view === "front"} className={`border px-6 py-3 text-[9px] tracking-[0.2em] transition-colors ${view === "front" ? "border-[#eee9e2] text-[#eee9e2]" : "border-white/20 text-white/50 hover:border-white/60"}`}>01 / FRONT</button>
