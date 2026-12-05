@@ -77,15 +77,13 @@ function AujlaEditPage() {
             </div>
             <div className="grid grid-cols-2 gap-x-3 gap-y-8 md:grid-cols-4 md:gap-x-6 md:gap-y-10">
               {drops.map((drop, index) => (
-                <button
+                <a
                   key={drop.number}
-                  type="button"
-                  aria-label={activeDrop === index ? `Show front of ${drop.name}` : `Show back of ${drop.name}`}
-                  aria-pressed={activeDrop === index}
-                  onClick={() => setActiveDrop((current) => current === index ? null : index)}
+                  href={`/drop-0${index + 1}`}
+                  aria-label={`Explore ${drop.name}`}
                   onPointerEnter={(event) => { if (event.pointerType === "mouse") setActiveDrop(index); }}
                   onPointerLeave={(event) => { if (event.pointerType === "mouse") setActiveDrop((current) => current === index ? null : current); }}
-                  className="group text-left"
+                  className="group block text-left"
                 >
                   <div className="drop-card relative aspect-[4/5] overflow-hidden bg-[#151515]">
                     <div className={`drop-card-inner absolute inset-0 ${activeDrop === index ? "is-flipped" : ""}`}>
@@ -96,9 +94,11 @@ function AujlaEditPage() {
                         <img src={drop.back} alt={`${drop.name} back`} loading="lazy" className="h-full w-full object-contain" />
                       </div>
                     </div>
+                    <span className="absolute bottom-3 right-3 bg-black/70 px-3 py-2 text-[8px] tracking-[0.2em] text-white opacity-0 transition-opacity group-hover:opacity-100">VIEW DROP ↗</span>
                   </div>
                   <p className="mt-4 text-center text-[9px] tracking-[0.13em] text-[#eee7df] md:text-[10px]">{drop.name}</p>
-                </button>
+                  <p className="mt-2 text-center text-[9px] tracking-[0.16em] text-white/45">₹ 799 · EXCLUSIVE RELEASE</p>
+                </a>
               ))}
             </div>
             <div className="mt-9 text-center md:mt-12">
