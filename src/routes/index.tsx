@@ -4,12 +4,20 @@ import { Footer } from "@/components/qissa/sections";
 
 import heroImage from "../../prfr.png";
 import editorialImage from "../../exact_dark_cinematic_photo_4k.png";
+import drop1Front from "../../drop1_front.jpeg";
+import drop1Back from "../../drop1_back.jpeg";
+import drop2Front from "../../drop2_front.jpeg";
+import drop2Back from "../../drop2_back.jpeg";
+import drop3Front from "../../drop3_front.jpeg";
+import drop3Back from "../../drop3_back.jpeg";
+import drop4Front from "../../drop4_front.jpeg";
+import drop4Back from "../../drop4_back.jpeg";
 
 const drops = [
-  { number: "01", name: "ONE OF 5-7 THINGS TEE" },
-  { number: "02", name: "P-POP CULTURE TEE" },
-  { number: "03", name: "WELCOME TEE" },
-  { number: "04", name: "MAINU TERE NA PYAAR TEE" },
+  { number: "01", name: "ONE OF 5-7 THINGS TEE", front: drop1Front, back: drop1Back },
+  { number: "02", name: "P-POP CULTURE TEE", front: drop2Front, back: drop2Back },
+  { number: "03", name: "WELCOME TEE", front: drop3Front, back: drop3Back },
+  { number: "04", name: "MAINU TERE NA PYAAR TEE", front: drop4Front, back: drop4Back },
 ];
 
 function SearchIcon() {
@@ -92,13 +100,11 @@ function AujlaEditPage() {
                 >
                   <div className="drop-card relative aspect-[4/5] overflow-hidden bg-[#151515]">
                     <div className={`drop-card-inner absolute inset-0 ${activeDrop === index ? "is-flipped" : ""}`}>
-                      <div className="drop-card-face absolute inset-0 flex flex-col items-center justify-center border border-white/5">
-                        <span className="font-serif text-7xl italic text-white/20 md:text-8xl">Q</span>
-                        <span className="mt-4 text-[8px] tracking-[0.2em] text-white/40">FRONT IMAGE TO COME</span>
+                      <div className="drop-card-face absolute inset-0 border border-white/5 bg-[#111111]">
+                        <img src={drop.front} alt={`${drop.name} front`} loading="lazy" className="h-full w-full object-contain" />
                       </div>
-                      <div className="drop-card-face drop-card-back absolute inset-0 flex flex-col items-center justify-center border border-white/5 bg-[#202020]">
-                        <span className="font-serif text-7xl italic text-white/20 md:text-8xl">Q</span>
-                        <span className="mt-4 text-[8px] tracking-[0.2em] text-white/40">BACK IMAGE TO COME</span>
+                      <div className="drop-card-face drop-card-back absolute inset-0 border border-white/5 bg-[#111111]">
+                        <img src={drop.back} alt={`${drop.name} back`} loading="lazy" className="h-full w-full object-contain" />
                       </div>
                     </div>
                   </div>
