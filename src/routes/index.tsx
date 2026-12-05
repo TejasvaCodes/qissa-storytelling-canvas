@@ -2,7 +2,7 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Footer } from "@/components/qissa/sections";
 
-import heroImage from "../../prfr.png";
+import heroImage from "../../qissaa_rolling_loud_hero_2k.png";
 import editorialImage from "../../exact_dark_cinematic_photo_4k.png";
 import drop1Front from "../../drop1_front.jpeg";
 import drop1Back from "../../drop1_back.jpeg";
