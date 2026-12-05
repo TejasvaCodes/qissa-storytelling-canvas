@@ -16,6 +16,10 @@ import bwhStud from "../../BWH stud.png";
 import bfljStud from "../../BFLJ stud.jpeg";
 import rfljStud from "../../RFLJ stud.jpeg";
 import mfljStud from "../../MFLJ stud.jpeg";
+import drop1Front from "../../drop1_front.jpeg";
+import drop2Front from "../../drop2_front.jpeg";
+import drop3Front from "../../drop3_front.jpeg";
+import drop4Front from "../../drop4_front.jpeg";
 
 export const Route = createFileRoute("/collections")({
   head: () => ({
@@ -30,6 +34,13 @@ export const Route = createFileRoute("/collections")({
   }),
   component: CollectionsPage,
 });
+
+const exclusiveDrops = [
+  { img: drop1Front, name: "One of 5-7 Things Tee", number: "01", to: "/drop-01" as const },
+  { img: drop2Front, name: "P-Pop Culture Tee", number: "02", to: "/drop-02" as const },
+  { img: drop3Front, name: "Welcome Tee", number: "03", to: "/drop-03" as const },
+  { img: drop4Front, name: "Mainu Tere Na Pyaar Tee", number: "04", to: "/drop-04" as const },
+];
 
 const pieces = [
   { img: bcjStud, name: "Black Crocodile", cat: "Jacket", price: "₹ 2,580", mrp: 4300, discount: "40%", to: "/velocita" as const },
@@ -63,10 +74,38 @@ function CollectionsPage() {
           </div>
         </section>
 
+        <section className="mt-20 md:mt-24">
+          <div className="shell">
+            <div className="mb-12 flex flex-col justify-between gap-5 md:mb-16 md:flex-row md:items-end">
+              <div>
+                <p data-reveal className="reveal eyebrow">01 · LIMITED CAPSULE</p>
+                <h2 data-reveal className="reveal display mt-4 text-[2.4rem] md:text-[4rem]">The Aujla Edit</h2>
+                <p data-reveal className="reveal mt-5 max-w-[48ch] text-sm leading-[1.9] text-muted-foreground">Four exclusive graphic tees. One capsule. Discover the QISSAA × AUJLA EDIT, available while this release lasts.</p>
+              </div>
+              <p className="eyebrow text-muted-foreground">EXCLUSIVE RELEASE · ₹ 799 EACH</p>
+            </div>
+            <div className="grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
+              {exclusiveDrops.map((drop) => (
+                <Link key={drop.number} to={drop.to} data-reveal className="reveal group">
+                  <div className="zoom-frame relative aspect-[3/4] w-full overflow-hidden bg-transparent">
+                    <img src={drop.img} alt={drop.name} loading="lazy" className="block h-full w-full scale-[1.16] object-cover object-center transition-transform duration-500 group-hover:scale-[1.2]" />
+                    <span className="absolute bottom-4 right-4 bg-black/75 px-3 py-2 text-[8px] tracking-[0.2em] text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">DISCOVER ↗</span>
+                  </div>
+                  <p className="font-serif mt-6 text-xl font-light">{drop.name}</p>
+                  <p className="eyebrow mt-2">THE AUJLA EDIT · EXCLUSIVE TEE</p>
+                  <div className="mt-3 flex flex-wrap items-baseline gap-2 text-sm tracking-wide"><span>₹ 799</span><span className="text-xs text-muted-foreground">LIMITED CAPSULE</span></div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+
+
         <section className="mt-24 md:mt-32">
           <div className="shell">
             <div className="mb-12 md:mb-16">
-              <p data-reveal className="reveal eyebrow">01 · OUTERWEAR</p>
+              <p data-reveal className="reveal eyebrow">02 · OUTERWEAR</p>
               <h2 data-reveal className="reveal display mt-4 text-[2.4rem] md:text-[4rem]">Jackets</h2>
             </div>
             <div className="grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">
@@ -87,7 +126,7 @@ function CollectionsPage() {
         <section className="mt-32 md:mt-40">
           <div className="shell">
             <div className="mb-12 md:mb-16">
-              <p data-reveal className="reveal eyebrow">02 · EVERYDAY ESSENTIALS</p>
+              <p data-reveal className="reveal eyebrow">03 · EVERYDAY ESSENTIALS</p>
               <h2 data-reveal className="reveal display mt-4 text-[2.4rem] md:text-[4rem]">Henleys</h2>
             </div>
             <div className="grid gap-x-8 gap-y-20 sm:grid-cols-2 lg:grid-cols-3">

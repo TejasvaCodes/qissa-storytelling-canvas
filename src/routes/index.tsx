@@ -1,183 +1,164 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import { Footer } from "@/components/qissa/sections";
 
-import { Nav } from "@/components/qissa/nav";
-import { Footer, Newsletter } from "@/components/qissa/sections";
-import { useReveal } from "@/hooks/use-reveal";
+import heroImage from "../../qissaa_rolling_loud_hero_2k.png";
+import editorialImage from "../../qissaa_section3_complete_2k.png";
+import drop1Front from "../../drop1_front.jpeg";
+import drop1Back from "../../drop1_back.jpeg";
+import drop2Front from "../../drop2_front.jpeg";
+import drop2Back from "../../drop2_back.jpeg";
+import drop3Front from "../../drop3_front.jpeg";
+import drop3Back from "../../drop3_back.jpeg";
+import drop4Front from "../../drop4_front.jpeg";
+import drop4Back from "../../drop4_back.jpeg";
 
-import prfrHero from "../../prfr.png";
-import img4671 from "../../IMG_4671.JPG";
-import bcjMain from "../../BCJ main.jpeg";
-import bfjMain from "../../BFJ main.jpeg";
-import mrjMain from "../../MRJ main.jpeg";
-import bhMain from "../../BH main.jpeg";
-import ferrariFront from "../../Ferrari-front-high-resolution.jpg";
-import adfrrImage from "../../adfrr.JPG";
-import img4600 from "../../IMG_4600.JPG";
-import darkCinematicImage from "../../exact_dark_cinematic_photo_4k.png";
-import vikramImage from "../../vikram.png";
-import goldenHourImage from "../../hero_golden_hour_4k.png";
-import porscheRooftopImage from "../../portrait_2k.png";
+const drops = [
+  { number: "01", name: "ONE OF 5-7 THINGS TEE", front: drop1Front, back: drop1Back },
+  { number: "02", name: "P-POP CULTURE TEE", front: drop2Front, back: drop2Back },
+  { number: "03", name: "WELCOME TEE", front: drop3Front, back: drop3Back },
+  { number: "04", name: "MAINU TERE NA PYAAR TEE", front: drop4Front, back: drop4Back },
+];
+
+function SearchIcon() {
+  return <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.4"><circle cx="10.8" cy="10.8" r="7.1"/><path d="m16 16 5 5"/></svg>;
+}
+function AccountIcon() {
+  return <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.4"><circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-1.7a7.5 7.5 0 0 1 15 0V21z"/></svg>;
+}
+function BagIcon() {
+  return <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.4"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>;
+}
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "QISSAA — Weave Your Dreams." },
-      {
-        name: "description",
-        content:
-          "QISSAA makes leather outerwear in limited numbers — cut by hand, made to be lived in. Discover the Autumn/Winter collection.",
-      },
-      { property: "og:title", content: "QISSAA — Weave Your Dreams." },
-      {
-        property: "og:description",
-        content:
-          "Leather outerwear made in limited numbers, cut by hand and made to be lived in.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { title: "THE AUJLA EDIT — QISSAA" },
+      { name: "description", content: "The AUJLA EDIT by QISSAA." },
     ],
   }),
-  component: HomePage,
+  component: AujlaEditPage,
 });
 
-function HomePage() {
-  useReveal();
+function AujlaEditPage() {
+  const [activeDrop, setActiveDrop] = useState<number | null>(null);
 
   return (
-    <div id="top" className="overflow-x-hidden">
-      <Nav />
-      <main>
-        <section className="relative mt-0 h-[100svh] min-h-[420px] overflow-hidden bg-[#08233d]">
-          <Link to="/velocita" aria-label="Shop Black Crocodile Jacket" className="absolute inset-0 grid grid-cols-1">
-            {[prfrHero].map((image, index) => (
-              <div key={index} className="h-full min-w-0 overflow-hidden">
-                {image && (
-                  <img
-                    src={image}
-                    alt={`QISSAA fashion campaign portrait ${index + 1}`}
-                    fetchPriority={index === 0 ? "high" : "auto"}
-                    className="h-full w-full object-cover object-center"
-                  />
-                )}
-              </div>
-            ))}
-          </Link>
-          <div className="pointer-events-none absolute bottom-[7%] right-[5%] z-10">
-            <span className="block whitespace-nowrap font-serif text-[clamp(7.875rem,18.375vw,17.0625rem)] font-normal leading-none tracking-[-0.09em] text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.28)]">QISSAA</span>
-          </div>
+    <div className="aujla-page min-h-screen overflow-x-hidden bg-[#0b0b0b] text-[#eee7df]">
+      <header className="fixed inset-x-0 top-0 z-50 bg-[#0b0b0b] text-[#eee7df]">
+        <div className="mx-auto flex h-[72px] max-w-[1800px] items-center justify-between px-6 md:px-[4.5rem]">
+          <Link to="/" aria-label="QISSAA home" className="font-serif text-[2rem] leading-none tracking-[-0.075em] md:text-[2.25rem]">QISSAA</Link>
+          <nav className="hidden items-center gap-8 text-[13px] md:flex lg:gap-11" aria-label="Main navigation">
+            <Link to="/collections" className="transition-opacity hover:opacity-60">Shop</Link>
+            <Link to="/collections" className="transition-opacity hover:opacity-60">Collections</Link>
+            <a href="#the-drop" className="border-b border-[#eee7df] pb-1 transition-opacity hover:opacity-60">Rolling Loud</a>
+            <Link to="/journal" className="transition-opacity hover:opacity-60">Journal</Link>
+          </nav>
+          <Link to="/original-qissaa" className="text-[9.6px] tracking-[0.16em] text-[#eee7df] transition-opacity hover:opacity-60 md:text-[10.4px]">CONTINUE ON MAIN SITE ↗</Link>
+        </div>
+      </header>
+
+      <main className="pt-[72px]">
+        <section className="relative flex h-[calc(100svh-72px)] min-h-[calc(100svh-72px)] items-center overflow-hidden">
+          <img src={heroImage} alt="AUJLA EDIT campaign visual" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-center" />
         </section>
 
-        <section className="m-0 w-full bg-[#08233d] p-0">
-          <Link to="/velocita" aria-label="Shop Black Crocodile Jacket" className="block">
-            <img
-              src={vikramImage}
-              alt="QISSAA Vikram campaign"
-              loading="lazy"
-              className="block h-auto w-full object-contain object-center"
-            />
-          </Link>
-        </section>
-
-        <section className="m-0 w-full bg-[#08233d] p-0">
-          <Link to="/alba-shearling" aria-label="Shop Black Ferrari Jacket" className="block">
-            <img
-              src={ferrariFront}
-              alt="Ferrari front view"
-              loading="lazy"
-              className="block h-auto w-full object-contain object-center"
-            />
-          </Link>
-        </section>
-
-        <section className="relative m-0 w-full bg-[#08233d] p-0">
-          <Link to="/black-waffle-henley" aria-label="Shop Black Waffle Henley" className="block">
-            <img
-              src={adfrrImage}
-              alt="QISSAA campaign"
-              loading="lazy"
-              className="block h-auto w-full object-contain object-center"
-            />
-          </Link>
-          <div className="pointer-events-none absolute left-[5%] top-[7%] z-10">
-            <span className="block whitespace-nowrap font-serif text-[clamp(7.875rem,18.375vw,17.0625rem)] font-normal leading-none tracking-[-0.09em] text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.28)]">QISSAA</span>
-          </div>
-        </section>
-
-        <section className="relative m-0 h-[100svh] min-h-[420px] w-full overflow-hidden bg-onyx p-0">
-          <Link to="/black-waffle-henley" aria-label="Shop Black Waffle Henley" className="absolute inset-0 block">
-            <img
-              src={img4600}
-              alt="QISSAA campaign"
-              loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover object-center"
-            />
-          </Link>
-        </section>
-
-        <section className="m-0 w-full bg-onyx p-0">
-          <Link to="/red-faux-leather-jacket" aria-label="Shop Red Faux Leather Jacket" className="block">
-            <img
-              src={darkCinematicImage}
-              alt="QISSAA dark cinematic fashion campaign"
-              loading="lazy"
-              className="block h-auto w-full object-contain object-center"
-            />
-          </Link>
-        </section>
-
-        <section className="m-0 w-full bg-onyx p-0">
-          <Link to="/notte-bomber" aria-label="Shop Marlboro Red Jacket" className="block">
-            <img
-              src={goldenHourImage}
-              alt="QISSAA golden hour fashion campaign"
-              loading="lazy"
-              className="block h-auto w-full object-contain object-center"
-            />
-          </Link>
-        </section>
-
-        <section className="m-0 w-full bg-onyx p-0">
-          <img
-            src={porscheRooftopImage}
-            alt="QISSAA Porsche rooftop fashion campaign"
-            loading="lazy"
-            className="block h-auto w-full object-contain object-center"
-          />
-        </section>
-
-        <section className="m-0 w-full bg-onyx px-0 py-[100px]">
-          <div className="grid items-center gap-0 lg:grid-cols-2 lg:gap-0">
-            <div data-reveal className="reveal zoom-frame m-0 w-full overflow-hidden">
-              <img
-                src={img4671}
-                alt="QISSAA fashion campaign portrait"
-                loading="lazy"
-                width={1200}
-                height={1500}
-                className="block h-auto w-full object-contain object-left"
-              />
+        <section id="the-drop" className="scroll-mt-[72px] bg-[#0b0b0b] px-5 pb-12 pt-10 md:px-10 md:pb-16 md:pt-12">
+          <div className="mx-auto max-w-[1600px]">
+            <div className="mb-9 flex items-center justify-center gap-6 md:mb-12">
+              <span className="h-px w-16 bg-[#eee7df]/60" />
+              <h2 className="text-[11px] tracking-[0.48em] text-[#eee7df]">THE DROP</h2>
+              <span className="h-px w-16 bg-[#eee7df]/60" />
             </div>
-            <div data-reveal className="reveal px-8 py-12 md:px-12 lg:pr-16">
-              <p className="eyebrow">The Atelier</p>
-              <h2 className="display mt-8 text-[2.2rem] text-background md:text-[3.4rem]">
-                Made to be worn. Made to be remembered.
-              </h2>
-              <p className="mt-10 max-w-[40ch] leading-[2] text-background/60">
-                Thoughtful design, considered details, and versatile pieces made to bring character to your everyday wardrobe.
-              </p>
-              <Link
-                to="/collections"
-                className="eyebrow link-underline mt-14 inline-block !text-background"
-              >
-                Explore the Collection
+            <div className="grid grid-cols-2 gap-x-3 gap-y-8 md:grid-cols-4 md:gap-x-6 md:gap-y-10">
+              {drops.map((drop, index) => (
+                <a
+                  key={drop.number}
+                  href={`/drop-0${index + 1}`}
+                  aria-label={`Explore ${drop.name}`}
+                  onPointerEnter={(event) => { if (event.pointerType === "mouse") setActiveDrop(index); }}
+                  onPointerLeave={(event) => { if (event.pointerType === "mouse") setActiveDrop((current) => current === index ? null : current); }}
+                  className="group block text-left"
+                >
+                  <div className="drop-card relative aspect-[4/5] overflow-hidden bg-[#151515]">
+                    <div className={`drop-card-inner absolute inset-0 ${activeDrop === index ? "is-flipped" : ""}`}>
+                      <div className="drop-card-face absolute inset-0 border border-white/5 bg-[#111111]">
+                        <img src={drop.front} alt={`${drop.name} front`} loading="lazy" className="h-full w-full object-contain" />
+                      </div>
+                      <div className="drop-card-face drop-card-back absolute inset-0 border border-white/5 bg-[#111111]">
+                        <img src={drop.back} alt={`${drop.name} back`} loading="lazy" className="h-full w-full object-contain" />
+                      </div>
+                    </div>
+                    <span className="absolute bottom-3 right-3 bg-black/70 px-3 py-2 text-[8px] tracking-[0.2em] text-white opacity-0 transition-opacity group-hover:opacity-100">VIEW DROP ↗</span>
+                  </div>
+                  <p className="mt-4 text-center text-[9px] tracking-[0.13em] text-[#eee7df] md:text-[10px]">{drop.name}</p>
+                  <p className="mt-2 text-center text-[9px] tracking-[0.16em] text-white/45">₹ 799 · EXCLUSIVE RELEASE</p>
+                </a>
+              ))}
+            </div>
+            <div className="mt-9 text-center md:mt-12">
+              <Link to="/collections" className="inline-flex min-w-[280px] items-center justify-between gap-8 bg-[#e8d9cb] px-8 py-3 text-[11px] tracking-[0.2em] text-[#171311] transition-colors hover:bg-white md:min-w-[375px]">
+                EXPLORE THE COLLECTION <span className="text-lg leading-none">→</span>
               </Link>
             </div>
           </div>
         </section>
 
-        <Newsletter />
+        <section className="grid border-y border-white/20 bg-[#0b0b0b] md:min-h-[360px] md:grid-cols-2">
+          <div className="relative min-h-[260px] overflow-hidden md:min-h-[360px]">
+            <img src={editorialImage} alt="QISSAA capsule editorial detail" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-center" />
+          </div>
+          <div className="flex items-center px-8 py-14 md:px-[12%] md:py-16">
+            <div className="max-w-[420px]">
+              <p className="text-[9px] tracking-[0.35em] text-[#c9c0b8]">THE CAPSULE</p>
+              <h2 className="mt-5 font-serif text-[2.6rem] italic leading-[0.98] tracking-[-0.04em] md:text-[3.1rem]">A festival edit<br />by QISSAA</h2>
+              <p className="mt-5 max-w-[350px] text-[13px] leading-6 text-[#c9c0b8]">A limited collection inspired by the culture, the crowd and the sound of Rolling Loud.</p>
+              <span className="mt-6 block h-px w-16 bg-[#eee7df]" />
+            </div>
+          </div>
+        </section>
+
+        <section className="grid grid-cols-1 divide-y divide-white/30 bg-[#0b0b0b] px-6 py-10 text-center sm:grid-cols-3 sm:divide-x sm:divide-y-0 md:px-10 md:py-12">
+          <div className="flex flex-col items-center justify-center py-7 sm:py-2">
+            <span className="text-3xl">◇</span>
+            <p className="mt-3 text-[10px] tracking-[0.24em]">LIMITED DROP</p>
+            <p className="mt-2 text-[12px] text-[#c9c0b8]">A special Rolling Loud release</p>
+          </div>
+          <div className="flex flex-col items-center justify-center py-7 sm:py-2">
+            <span className="text-3xl">ϟ</span>
+            <p className="mt-3 text-[10px] tracking-[0.24em]">FESTIVAL READY</p>
+            <p className="mt-2 text-[12px] text-[#c9c0b8]">Built for the live energy</p>
+          </div>
+          <div className="flex flex-col items-center justify-center py-7 sm:py-2">
+            <span className="text-3xl">∞</span>
+            <p className="mt-3 text-[10px] tracking-[0.24em]">QISSAA ORIGINALS</p>
+            <p className="mt-2 text-[12px] text-[#c9c0b8]">The sound, the style, the story</p>
+          </div>
+        </section>
       </main>
+
       <Footer />
+      <style>{`
+        .aujla-page footer {
+          background: #0b0b0b !important;
+          color: #eee7df !important;
+          border-color: rgba(255,255,255,.2) !important;
+        }
+        .aujla-page footer a[aria-label="QISSAA — Weave Your Dreams"] { color: #eee7df !important; }
+        .aujla-page footer a[aria-label="QISSAA — Weave Your Dreams"] span:last-child { color: #c9c0b8 !important; }
+        .aujla-page footer .text-black { color: #eee7df !important; }
+        .aujla-page footer .text-foreground { color: #eee7df !important; }
+        .aujla-page footer .text-muted-foreground { color: #aaa19a !important; }
+        .drop-card { perspective: 1100px; }
+        .drop-card-inner {
+          width: 100%; height: 100%; transform-style: preserve-3d;
+          transition: transform 620ms cubic-bezier(.22,.75,.25,1);
+        }
+        .drop-card-inner.is-flipped { transform: rotateY(180deg); }
+        .drop-card-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+        .drop-card-back { transform: rotateY(180deg); }
+        @media (prefers-reduced-motion: reduce) { .drop-card-inner { transition-duration: 1ms; } }
+      `}</style>
     </div>
   );
 }

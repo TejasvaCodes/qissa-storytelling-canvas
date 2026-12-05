@@ -10,6 +10,10 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as Drop01RouteImport } from './routes/drop-01'
+import { Route as Drop02RouteImport } from './routes/drop-02'
+import { Route as Drop03RouteImport } from './routes/drop-03'
+import { Route as Drop04RouteImport } from './routes/drop-04'
 import { Route as AccountRouteImport } from './routes/account'
 import { Route as AlbaShearlingRouteImport } from './routes/alba-shearling'
 import { Route as BagRouteImport } from './routes/bag'
@@ -32,6 +36,10 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Drop01Route = Drop01RouteImport.update({ id: '/drop-01', path: '/drop-01', getParentRoute: () => rootRouteImport } as any)
+const Drop02Route = Drop02RouteImport.update({ id: '/drop-02', path: '/drop-02', getParentRoute: () => rootRouteImport } as any)
+const Drop03Route = Drop03RouteImport.update({ id: '/drop-03', path: '/drop-03', getParentRoute: () => rootRouteImport } as any)
+const Drop04Route = Drop04RouteImport.update({ id: '/drop-04', path: '/drop-04', getParentRoute: () => rootRouteImport } as any)
 const AccountRoute = AccountRouteImport.update({
   id: '/account',
   path: '/account',
@@ -102,6 +110,10 @@ const VelocitaRoute = VelocitaRouteImport.update({
 } as any)
 
 export interface FileRoutesByFullPath {
+  '/drop-01': typeof Drop01Route
+  '/drop-02': typeof Drop02Route
+  '/drop-03': typeof Drop03Route
+  '/drop-04': typeof Drop04Route
   '/black-faux-leather-jacket': typeof BlackFauxLeatherJacketRoute
   '/red-faux-leather-jacket': typeof RedFauxLeatherJacketRoute
   '/maroon-faux-leather-jacket': typeof MaroonFauxLeatherJacketRoute
@@ -162,6 +174,10 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
+    | '/drop-01'
+    | '/drop-02'
+    | '/drop-03'
+    | '/drop-04'
     | '/black-faux-leather-jacket'
     | '/red-faux-leather-jacket'
     | '/maroon-faux-leather-jacket'
@@ -181,6 +197,10 @@ export interface FileRouteTypes {
     | '/velocita'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/drop-01'
+    | '/drop-02'
+    | '/drop-03'
+    | '/drop-04'
     | '/black-faux-leather-jacket'
     | '/red-faux-leather-jacket'
     | '/maroon-faux-leather-jacket'
@@ -199,6 +219,10 @@ export interface FileRouteTypes {
     | '/strada-blouson'
     | '/velocita'
   id:
+    | '/drop-01'
+    | '/drop-02'
+    | '/drop-03'
+    | '/drop-04'
     | '/black-faux-leather-jacket'
     | '/red-faux-leather-jacket'
     | '/maroon-faux-leather-jacket'
@@ -220,6 +244,10 @@ export interface FileRouteTypes {
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
+  Drop01Route: typeof Drop01Route
+  Drop02Route: typeof Drop02Route
+  Drop03Route: typeof Drop03Route
+  Drop04Route: typeof Drop04Route
   BlackFauxLeatherJacketRoute: typeof BlackFauxLeatherJacketRoute
   RedFauxLeatherJacketRoute: typeof RedFauxLeatherJacketRoute
   MaroonFauxLeatherJacketRoute: typeof MaroonFauxLeatherJacketRoute
@@ -241,6 +269,10 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/drop-01': { id: '/drop-01'; path: '/drop-01'; fullPath: '/drop-01'; preLoaderRoute: typeof Drop01RouteImport; parentRoute: typeof rootRouteImport }
+    '/drop-02': { id: '/drop-02'; path: '/drop-02'; fullPath: '/drop-02'; preLoaderRoute: typeof Drop02RouteImport; parentRoute: typeof rootRouteImport }
+    '/drop-03': { id: '/drop-03'; path: '/drop-03'; fullPath: '/drop-03'; preLoaderRoute: typeof Drop03RouteImport; parentRoute: typeof rootRouteImport }
+    '/drop-04': { id: '/drop-04'; path: '/drop-04'; fullPath: '/drop-04'; preLoaderRoute: typeof Drop04RouteImport; parentRoute: typeof rootRouteImport }
     '/': {
       id: '/'
       path: '/'
@@ -346,6 +378,10 @@ declare module '@tanstack/react-router' {
 }
 
 const rootRouteChildren: RootRouteChildren = {
+  Drop01Route: Drop01Route,
+  Drop02Route: Drop02Route,
+  Drop03Route: Drop03Route,
+  Drop04Route: Drop04Route,
   BlackFauxLeatherJacketRoute: BlackFauxLeatherJacketRoute,
   RedFauxLeatherJacketRoute: RedFauxLeatherJacketRoute,
   MaroonFauxLeatherJacketRoute: MaroonFauxLeatherJacketRoute,
