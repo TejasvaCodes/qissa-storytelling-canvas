@@ -65,8 +65,8 @@ function AujlaEditPage() {
                   aria-label={activeDrop === index ? `Show front of ${drop.name}` : `Show back of ${drop.name}`}
                   aria-pressed={activeDrop === index}
                   onClick={() => setActiveDrop((current) => current === index ? null : index)}
-                  onMouseEnter={() => setActiveDrop(index)}
-                  onMouseLeave={() => setActiveDrop((current) => current === index ? null : current)}
+                  onPointerEnter={(event) => { if (event.pointerType === "mouse") setActiveDrop(index); }}
+                  onPointerLeave={(event) => { if (event.pointerType === "mouse") setActiveDrop((current) => current === index ? null : current); }}
                   className="group text-left"
                 >
                   <div className="drop-card relative aspect-[4/5] overflow-hidden bg-[#e8e4dc]">
