@@ -143,6 +143,7 @@ function BagPage() {
                   ))}
                   {checkoutError && <p role="alert" className="text-xs leading-relaxed text-red-700">{checkoutError}</p>}
                   {orderCreated && <p role="status" className="border border-border bg-background p-4 text-xs leading-relaxed text-foreground">Order <strong>{orderCreated}</strong> was saved successfully in the QISSAA database. WhatsApp is not connected yet, so your bag has been kept intact for testing.</p>}
+                  <p className="text-xs leading-relaxed text-muted-foreground">After clicking <strong>Continue to WhatsApp</strong>, a new page will open asking you to open WhatsApp. Tap <strong>Open App</strong> or <strong>Continue to WhatsApp Web</strong> to proceed with your order and complete the payment.</p>
                   <button type="submit" disabled={!validDetails || submitting} className="lift eyebrow w-full bg-foreground py-5 !text-primary-foreground hover:bg-accent disabled:cursor-not-allowed disabled:opacity-40">{submitting ? "Creating Order…" : orderCreated ? "Create Another Test Order" : "Continue to WhatsApp"}</button>
                   <button type="button" onClick={() => setShowDetails(false)} disabled={submitting} className="eyebrow link-underline text-foreground disabled:opacity-40">Back to summary</button>
                 </form>
