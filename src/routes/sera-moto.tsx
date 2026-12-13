@@ -10,8 +10,8 @@ const product = {
   name: "White Henley",
   category: "Henley",
   number: "06",
-  price: 800,
-  originalPrice: 1143,
+  price: 1200,
+  originalPrice: 1714,
   description: "A clean Henley essential designed for effortless everyday wear.",
   views: [
     { src: main, alt: "White Henley — front" },
