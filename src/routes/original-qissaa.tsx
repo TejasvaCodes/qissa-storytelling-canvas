@@ -45,7 +45,7 @@ function OriginalQissaaPage() {
 
   return (
     <div id="top" className="overflow-x-hidden">
-      <Nav />
+      <Nav hideLogo />
       <main>
         <section className="relative mt-0 h-[100svh] min-h-[420px] overflow-hidden bg-[#08233d]">
           <Link to="/velocita" aria-label="Shop Black Crocodile Jacket" className="absolute inset-0 grid grid-cols-1">

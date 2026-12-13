@@ -9,7 +9,7 @@ const left = [
   { label: "BULK ORDER", to: "/bulk-order" as const },
 ];
 
-export function Nav() {
+export function Nav({ hideLogo = false }: { hideLogo?: boolean }) {
   const { pathname } = useLocation();
   const isHome = pathname === "/";
   const isJournal = pathname === "/journal";
@@ -62,7 +62,7 @@ export function Nav() {
         </div>
       </div>
 
-      {!isHome && (
+      {!isHome && !hideLogo && (
         <Link
           to="/"
           aria-label="QISSAA home"
