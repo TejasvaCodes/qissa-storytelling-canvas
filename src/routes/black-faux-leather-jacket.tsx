@@ -9,8 +9,8 @@ const product = {
   name: "Obsidian Faux",
   category: "Jacket",
   number: "10",
-  price: 1199,
-  originalPrice: 1713,
+  price: 1600,
+  originalPrice: 2286,
   description: "A timeless black faux leather jacket designed to bring an effortless edge to your everyday look.",
   views: [
     { src: stud, alt: "Obsidian Faux — studio" },
