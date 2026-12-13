@@ -9,8 +9,8 @@ const product = {
   name: "Black Waffle Henley",
   category: "Henley",
   number: "09",
-  price: 800,
-  originalPrice: 1143,
+  price: 1200,
+  originalPrice: 1714,
   description: "A textured waffle-knit Henley designed for effortless everyday wear.",
   views: [
     { src: main, alt: "Black Waffle Henley — front" },

@@ -47,14 +47,14 @@ const pieces = [
   { img: mrjStud, name: "Marlboro Red", cat: "Jacket", price: "₹ 2,460", mrp: 4100, discount: "40%", to: "/notte-bomber" as const },
   { img: gpjStud, name: "Porsche Green", cat: "Jacket", price: "₹ 2,580", mrp: 4300, discount: "40%", to: "/strada-blouson" as const },
   { img: bfjStud, name: "Black Ferrari", cat: "Jacket", price: "₹ 2,460", mrp: 4100, discount: "40%", to: "/alba-shearling" as const },
-  { img: bhStud, name: "Black Henley", cat: "Henley", price: "₹ 800", mrp: 1143, discount: "30%", to: "/riposo-quilted" as const },
-  { img: whStud, name: "White Henley", cat: "Henley", price: "₹ 800", mrp: 1143, discount: "30%", to: "/sera-moto" as const },
-  { img: hbhMain, name: "Half black Henley", cat: "Henley", price: "₹ 800", mrp: 1143, discount: "30%", to: "/mezzanotte-coat" as const },
-  { img: hwhMain, name: "Half white Henley", cat: "Henley", price: "₹ 800", mrp: 1143, discount: "30%", to: "/corso-overshirt" as const },
-  { img: bwhStud, name: "Black Waffle Henley", cat: "Henley", price: "₹ 800", mrp: 1143, discount: "30%", to: "/black-waffle-henley" as const },
-  { img: bfljStud, name: "Obsidian Faux", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/black-faux-leather-jacket" as const },
-  { img: rfljStud, name: "Crimson Noir Faux", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/red-faux-leather-jacket" as const },
-  { img: mfljStud, name: "Oxblood Faux", cat: "Jacket", price: "₹ 1,199", mrp: 1713, discount: "30%", to: "/maroon-faux-leather-jacket" as const },
+  { img: bhStud, name: "Black Henley", cat: "Henley", price: "₹ 1,200", mrp: 1714, discount: "30%", to: "/riposo-quilted" as const },
+  { img: whStud, name: "White Henley", cat: "Henley", price: "₹ 1,200", mrp: 1714, discount: "30%", to: "/sera-moto" as const },
+  { img: hbhMain, name: "Half black Henley", cat: "Henley", price: "₹ 1,200", mrp: 1714, discount: "30%", to: "/mezzanotte-coat" as const },
+  { img: hwhMain, name: "Half white Henley", cat: "Henley", price: "₹ 1,200", mrp: 1714, discount: "30%", to: "/corso-overshirt" as const },
+  { img: bwhStud, name: "Black Waffle Henley", cat: "Henley", price: "₹ 1,200", mrp: 1714, discount: "30%", to: "/black-waffle-henley" as const },
+  { img: bfljStud, name: "Obsidian Faux", cat: "Jacket", price: "₹ 1,600", mrp: 2286, discount: "30%", to: "/black-faux-leather-jacket" as const },
+  { img: rfljStud, name: "Crimson Noir Faux", cat: "Jacket", price: "₹ 1,600", mrp: 2286, discount: "30%", to: "/red-faux-leather-jacket" as const },
+  { img: mfljStud, name: "Oxblood Faux", cat: "Jacket", price: "₹ 1,600", mrp: 2286, discount: "30%", to: "/maroon-faux-leather-jacket" as const },
 ];
 
 function CollectionsPage() {
