@@ -9,8 +9,8 @@ const product = {
   name: "Crimson Noir Faux",
   category: "Jacket",
   number: "11",
-  price: 1199,
-  originalPrice: 1713,
+  price: 1600,
+  originalPrice: 2286,
   description: "A bold red faux leather jacket made to stand out while keeping your everyday style effortless.",
   views: [
     { src: stud, alt: "Crimson Noir Faux — studio" },
