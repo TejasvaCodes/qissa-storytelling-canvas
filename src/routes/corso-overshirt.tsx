@@ -8,8 +8,8 @@ const product = {
   name: "Half white Henley",
   category: "Henley",
   number: "08",
-  price: 800,
-  originalPrice: 1143,
+  price: 1200,
+  originalPrice: 1714,
   soldOut: true,
   description: "A short-sleeve Henley essential for easy, everyday styling.",
   views: [
