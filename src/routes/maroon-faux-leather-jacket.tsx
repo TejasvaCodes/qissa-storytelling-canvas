@@ -9,8 +9,8 @@ const product = {
   name: "Oxblood Faux",
   category: "Jacket",
   number: "12",
-  price: 1199,
-  originalPrice: 1713,
+  price: 1600,
+  originalPrice: 2286,
   description: "A rich maroon faux leather jacket that adds depth and character to your everyday wardrobe.",
   views: [
     { src: stud, alt: "Oxblood Faux — studio" },
